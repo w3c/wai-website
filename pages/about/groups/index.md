@@ -46,6 +46,10 @@ The ARIA Working Group includes the:
  - [Authoring Practices Guide Task Force](/about/groups/task-forces/practices/)
  - [Portable Document Format Accessibility APIs Mapping Task Force](/about/groups/task-forces/pdf-aam/)
 
+## Authoring Tool Accessibility Guidelines Working Group
+
+The mission of the [Authoring Tool Accessibility Guidelines (ATAG) Working Group](/about/groups/atagwg/) is to produce guidelines for the development of authoring tools that are accessible to authors with disabilities and enable the creation of accessible content for end users.
+
 ## WAI Interest Group
 
 The [WAI Interest Group](/about/groups/waiig/) is a public forum with mailing lists for sharing information and exchanging ideas about W3C’s digital accessibility work.

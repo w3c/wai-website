@@ -2,7 +2,7 @@
 # Do not translate the Sitemap
 title: WAI Site Map
 lang: en
-last_updated: 2025-03-06
+last_updated: 2026-11-23
 permalink: /sitemap/
 parent: "/"
 github:
@@ -61,7 +61,7 @@ _To get short descriptions of primary content, see [[WAI Resources]](/resources/
   - [Accessibility Guidelines Working Group (AGWG)]({{ "/about/groups/agwg/" | relative_url }})
   - [Accessible Platform Architectures Working Group (APA)]({{ "/about/groups/apawg/" | relative_url }})
   - [Accessible Rich Internet Applications Working Group (ARIA)]({{ "/about/groups/ariawg/" | relative_url }})
-  - [Education & Outreach Working Group (EOWG)]({{ "/about/groups/eowg/" | relative_url }})
+  - [Authoring Tool Accessibility Guidelines (ATAG) Working Group]({{ "/about/groups/ariawg/" | relative_url }})
   - [WAI Interest Group (WAI IG)]({{ "/about/groups/waiig/" | relative_url }})
   - [Group Task Forces]({{ "/about/groups/taskforces/" | relative_url }})
 - [[Translating WAI Documents]](/about/translating/)

@@ -2,7 +2,7 @@
 title: Participate in WAI
 nav_title: "Participate in WAI"
 lang: en
-last_updated: 2025-11-14
+last_updated: 2026-11-23
 permalink: /about/participating/
 ref: /about/participating/
 
@@ -103,9 +103,10 @@ including requirements for participation and contribution. See the
 Working Group pages below to find what group best fits your interests
 and to get information on participation.
 
--   **[AG WG](/WAI/GL)** &mdash; The Accessibility Guidelines Working Group develops guidelines for web pages, web applications, and other web content. **See [Participating in AG WG](/WAI/GL/participation)**.
--   **[APA](/WAI/APA/)** &mdash; The Accessible Platform Architectures (APA) Working Group reviews W3C's specifications for accessibility support and develops technical support materials. **See [Participating in APA WG](/WAI/APA/participation)**.
--   **[ARIA](/WAI/ARIA/)** &mdash; The Accessible Rich Internet Applications Working Group develops a suite of accessible rich internet applications (ARIA) resources, and accessible APIs and mappings. **See [Participating in ARIA WG](/WAI/ARIA/participation)**.
+-   **[AG WG](/about/groups/agwg/)** &mdash; The Accessibility Guidelines Working Group develops guidelines for web pages, web applications, and other web content. See [Contribute to AG WG work](/about/groups/agwg/#contribute-to-the-work).
+-   **[APA](/about/groups/ariawg/)** &mdash; The Accessible Platform Architectures (APA) Working Group reviews W3C's specifications for accessibility support and develops technical support materials. See [Contribute to APA WG work](/about/groups/apawg/#contribute-to-the-work).
+-   **[ARIA](/about/groups/ariawg/)** &mdash; The Accessible Rich Internet Applications Working Group develops a suite of accessible rich internet applications (ARIA) resources, and accessible APIs and mappings. See [Contribute to ARIA WG work](/about/groups/ariawg/#contribute-to-the-work).
+-   **[ATAG](/about/groups/atagwg/)** &mdash; The Authoring Tool Accessibility Working Group develops guidelines for authoring tools. See [Contribute to ATAG WG work](/about/groups/atagwg/#contribute-to-the-work).
 
 ## Support WAI Financially
 
