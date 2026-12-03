@@ -3,11 +3,11 @@
 # In this first section, do not translate the words before a colon. For example, do not translate "title:". Do translate the text after "title:"
 title: Web无障碍简介 
 lang: zh-hans
-last_updated: 2024-03-07
+last_updated: 2024-03-07 # Keep the date of the English version
 first_published: "2005年2月"
 
 translation:
-  last_updated: 2024-10-27  # Put the date of this translation YYYY-MM-DD (with month in the middle)
+  last_updated: 2026-12-03  # Put the date of this translation YYYY-MM-DD (with month in the middle)
 
 translators: #Add one -name: line for every translator
 - name: "冉若曦"
