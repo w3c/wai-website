@@ -9,7 +9,7 @@ first_published: "as a draft in 1999"
 description: Εξερευνά τη μεγάλη ποικιλία ανθρώπων και ικανοτήτων. Επισημαίνει εμπόδια προσβασιμότητας που μπορεί να αντιμετωπίσουν οι άνθρωποι εξαιτίας μη προσβάσιμης ψηφιακής τεχνολογίας.
 
 translation:
-last_updated: 2026-09-20
+  last_updated: 2026-09-20
 
 translators:    # remove from the beginning of this line and the lines below: "# " (the hash sign and the space)
 - name: "Anastasis Vourliotakis"   # Replace Jan Doe with translator name
