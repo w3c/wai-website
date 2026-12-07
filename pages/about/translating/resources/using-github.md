@@ -122,7 +122,7 @@ In accordance with the WAI Translations process, please always [declare your int
    <p>In the appearing "Commit changes" modal window, you can rename your commit message to better reflect what you have changed. Then, select "Create a new branch for this commit and start a pull request" and click on "Propose changes".
    {% include showhidebutton.html showtext="Show screenshot" hidetext="Hide screenshot" target=".propose-changes" %}</p>
    <figure class="propose-changes screenshot">
-      {% include image.html src="about/translating/propose-changes.jpg" alt="Screenshot of the “Propose changes” modal window in GitHub. The “Commit message” field says “Create French translation for Tips in Designing page”. The “Propose changes” button, next to the “Cancel” button, is outlined in dark orange." %}
+      {% include image.html src="about/translating/propose-changes.jpg" alt="Screenshot of the “Commit changes” modal window in GitHub. The “Commit message” field says “Create French translation for Tips in Designing page”. The “Propose changes” button, next to the “Cancel” button, is outlined in dark orange." %}
    </figure>
    <p>&#127881; <strong>Congrats! You have now commited your changes!</strong></p>
    </li>
