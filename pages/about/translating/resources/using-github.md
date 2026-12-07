@@ -2,7 +2,7 @@
 title: "How to Use GitHub to Translate WAI Resources"
 nav_title: Using GitHub
 lang: en
-last_updated: 2024-04-09
+last_updated: 2026-12-07
 description: Help make the Web accessible to people with disabilities around the world. We appreciate your contributions to translating W3C WAI accessibility resources.
 
 permalink: /about/translating/resources/using-github/
@@ -21,14 +21,19 @@ footer: |
   <p>Developed as part of the <a href="https://www.w3.org/WAI/about/projects/wai-coop/">WAI-CooP project</a>, co-funded by the European Commission.</p>
 
 inline_css: |
-   figure.screenshot {
-      margin-block-start: 1em;   
-   }
+  figure.screenshot {
+    margin-block-start: 1em;   
+  }
    
-   figure.screenshot img {
-      box-shadow: 3px 3px 3px #ddd;
-   }
-
+  figure.screenshot img {
+    box-shadow: 3px 3px 3px #ddd;
+  }
+  
+  @media (width >=47.5rem){
+    figure.screenshot--snippet img {
+      max-width: 50%;
+    }
+  }
 ---
 {::nomarkdown}
 {% include box.html type="start" h="2" title="Summary" class="full" %}
@@ -112,17 +117,17 @@ In accordance with the WAI Translations process, please always [declare your int
    Edit the content to translate the file, following guidance from <a href="/WAI/about/translating/resources/technical-steps/">Creating a New Translation</a> page.
    </li>
    <li>
-   When you are happy with your work, click on "Commit changes..." to save the changes.
+   When you are happy with your work, click on "Commit changes..."
    {% include showhidebutton.html showtext="Show screenshot" hidetext="Hide screenshot" target=".commit-changes" %}
    <figure class="commit-changes screenshot">
       {% include image.html src="about/translating/commit-changes.jpg" alt="Screenshot of the edit view in GitHub. The “Commit changes...” button, next to the “Cancel changes” button, is outlined in dark orange." %}
    </figure>
    </li>
    <li>
-   <p>In the appearing "Propose changes" modal window, you can rename your commit message to better reflect what you have changed. Then, click on "Propose changes".
+   <p>In the appearing "Commit changes" modal window, you can rename your commit message to better reflect what you have changed. Then, select "Create a new branch for this commit and start a pull request" and click on "Propose changes".
    {% include showhidebutton.html showtext="Show screenshot" hidetext="Hide screenshot" target=".propose-changes" %}</p>
-   <figure class="propose-changes screenshot">
-      {% include image.html src="about/translating/propose-changes.jpg" alt="Screenshot of the “Propose changes” modal window in GitHub. The “Commit message” field says “Create french translation for Tips in Designing page”. The “Propose changes” button, next to the “Cancel” button, is outlined in dark orange." %}
+   <figure class="propose-changes screenshot screenshot--snippet">
+      {% include image.html src="about/translating/propose-changes.jpg" alt="Screenshot of the “Commit changes” modal window in GitHub. The “Commit message” field says “Create French translation for Tips in Designing page”. The “Propose changes” button, next to the “Cancel” button, is outlined in dark orange." %}
    </figure>
    <p>&#127881; <strong>Congrats! You have now commited your changes!</strong></p>
    </li>
