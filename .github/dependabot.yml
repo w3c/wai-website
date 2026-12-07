@@ -27,8 +27,7 @@ updates:
       # https://docs.github.com/en/actions/writing-workflows/choosing-when-your-workflow-runs/events-that-trigger-workflows#schedule
       time: "06:45"
     allow:
-      - dependency-name: "wai-website-theme"
-      - dependency-name: "wai-website-plugin"
+      - dependency-type: direct
     cooldown:
       exclude:
         - "wai-website-theme"
