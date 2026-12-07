@@ -50,21 +50,6 @@ This page explains how you can participate in reviewing translations of Web Acce
 {% include toc.html type="end" %}
 {:/}
 
-{::nomarkdown}
-{% include box.html type="start" class="highlighted" %}
-{:/}
-**W3C staff temporarily has limited availability to support WAI translations.**
-
-We expect to resume full support by late October 2026. Thank you very much for your patience, if we are not able to reply to you until then. We greatly appreciate contributions and look forward to supporting you as soon as possible.
-
-To receive updates, subscribe to the WAI Translations mailing list by sending an e-mail to <public-wai-translations-request@w3.org> with subject: “subscribe”.
-
-For time-sensitive requests, contact <wai@w3.org>.
-
-{::nomarkdown}
-{% include box.html type="end" %}
-{:/}
-
 ## Overview
 
 The W3C Web Accessibility Initiative (WAI) welcomes contributions to review volunteer translations before they are published on the WAI website.
@@ -118,7 +103,7 @@ A technique for proof-reading is to listen to the translation being read aloud, 
 {:/}
 
 ### Specific wording {#specific-wording}
-- Check [other translations in your language](/translations) to see how similar words and concepts have been translated. In particular, [Authorized Translations](https://www.w3.org/Translations/authorized.html) have had significant review and input.
+- Check [other translations in your language](/translations) to see how similar words and concepts have been translated. In particular, [authorized translations](https://www.w3.org/standards/translations/authorized/) have had significant review and input.
 - Consider different dialects. Where possible, the translation should use words and phrases that will be best understood across different areas.
 - The translator and reviewer(s) might want to work together to consider different options for some wording.
 - When you decide on translation of unclear words and phrases that will likely be in other resources, feel free to add them to the [Glossary for your language {% include_cached external.html %}](https://github.com/w3c/wai-translations/tree/main/glossaries/).
