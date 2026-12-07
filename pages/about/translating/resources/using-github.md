@@ -2,7 +2,7 @@
 title: "How to Use GitHub to Translate WAI Resources"
 nav_title: Using GitHub
 lang: en
-last_updated: 2024-04-09
+last_updated: 2026-12-07
 description: Help make the Web accessible to people with disabilities around the world. We appreciate your contributions to translating W3C WAI accessibility resources.
 
 permalink: /about/translating/resources/using-github/
@@ -112,17 +112,17 @@ In accordance with the WAI Translations process, please always [declare your int
    Edit the content to translate the file, following guidance from <a href="/WAI/about/translating/resources/technical-steps/">Creating a New Translation</a> page.
    </li>
    <li>
-   When you are happy with your work, click on "Commit changes..." to save the changes.
+   When you are happy with your work, click on "Commit changes..."
    {% include showhidebutton.html showtext="Show screenshot" hidetext="Hide screenshot" target=".commit-changes" %}
    <figure class="commit-changes screenshot">
       {% include image.html src="about/translating/commit-changes.jpg" alt="Screenshot of the edit view in GitHub. The “Commit changes...” button, next to the “Cancel changes” button, is outlined in dark orange." %}
    </figure>
    </li>
    <li>
-   <p>In the appearing "Propose changes" modal window, you can rename your commit message to better reflect what you have changed. Then, click on "Propose changes".
+   <p>In the appearing "Commit changes" modal window, you can rename your commit message to better reflect what you have changed. Then, select "Create a new branch for this commit and start a pull request" and click on "Propose changes".
    {% include showhidebutton.html showtext="Show screenshot" hidetext="Hide screenshot" target=".propose-changes" %}</p>
    <figure class="propose-changes screenshot">
-      {% include image.html src="about/translating/propose-changes.jpg" alt="Screenshot of the “Propose changes” modal window in GitHub. The “Commit message” field says “Create french translation for Tips in Designing page”. The “Propose changes” button, next to the “Cancel” button, is outlined in dark orange." %}
+      {% include image.html src="about/translating/propose-changes.jpg" alt="Screenshot of the “Propose changes” modal window in GitHub. The “Commit message” field says “Create French translation for Tips in Designing page”. The “Propose changes” button, next to the “Cancel” button, is outlined in dark orange." %}
    </figure>
    <p>&#127881; <strong>Congrats! You have now commited your changes!</strong></p>
    </li>
