@@ -3,11 +3,11 @@
 # In this first section, do not translate the words before a colon. For example, do not translate "title:". Do translate the text after "title:"
 title: Web无障碍简介 
 lang: zh-hans
-last_updated: 2024-03-07
+last_updated: 2026-02-03 # Keep the date of the English version
 first_published: "2005年2月"
 
 translation:
-  last_updated: 2024-10-27  # Put the date of this translation YYYY-MM-DD (with month in the middle)
+  last_updated: 2026-12-03  # Put the date of this translation YYYY-MM-DD (with month in the middle)
 
 translators: #Add one -name: line for every translator
 - name: "冉若曦"
@@ -141,7 +141,7 @@ Web为许多残疾人提供了前所未有的获取信息和互动的可能性�
 
 Web无障碍依赖于几个共同工作的组件，包括Web技术、Web浏览器和其他“用户代理”、创作工具和网站。
 
-W3C Web无障碍推进 ([WAI](/about/participating/))开发描述无障碍解决方案的技术规范、指南、技术和支持资源。这些被认为是无障碍网页的国际标准;例如, <abbr title="Web Content Accessibility Guidelines (WCAG)">WCAG</abbr> 2.0 也是 <abbr title="International Organization for Standardization">ISO</abbr>标准: ISO/<abbr title="International Electrotechnical Commission">IEC</abbr> 40500。
+W3C Web无障碍推进 ([WAI](/about/participating/))开发描述无障碍解决方案的技术规范、指南、技术和支持资源。这些被认为是无障碍网页的国际标准;例如, <abbr title="Web Content Accessibility Guidelines (WCAG)">WCAG</abbr> 2.2 也是 <abbr title="International Organization for Standardization">ISO</abbr>标准: ISO/<abbr title="International Electrotechnical Commission">IEC</abbr> 40500。
 
 {::nomarkdown}
 {% include box.html type="start" h="3" title="更多关于如何使Web无障碍" class="simple aside" %}
@@ -207,7 +207,7 @@ W3C Web无障碍推进 ([WAI](/about/participating/))开发描述无障碍解决
 
 图像应包括*[等效替代文本](https://www.w3.org/WAI/WCAG22/Understanding/text-alternatives)* (alt文本) 在标记语言或者代码中.
 
-如果没有为图像提供alt文本，则图像信息是不可访问的，例如，对于无法看到和使用屏幕阅读器的人来说，屏幕阅读器会大声读出页面上的信息，包括可视图像的alt文本。
+如果没有为图像提供alt文本，则图像信息是不可访问的，例如，对于看不见图片、依靠屏幕阅读器获取网页信息的人来说，屏幕阅读器会大声读出页面上的信息，包括可视图像的alt文本。
 
 当提供相同的alt文本时，盲人和关闭图像的人(例如，在带宽昂贵或较低的地区)都可以获得这些信息。它也适用于无法看到图像的技术，比如搜索引擎。
 
