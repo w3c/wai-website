@@ -9,7 +9,7 @@ GIT
 
 GIT
   remote: https://github.com/w3c/wai-website-theme
-  revision: f4da49dfa9d83423aa5c1e9dd91e6dc5c42ee0d6
+  revision: ef763a2ab5b9ffbb535be68c8eb46fda4e459d9c
   branch: main
   specs:
     wai-website-theme (1.10)
