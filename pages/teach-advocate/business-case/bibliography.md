@@ -135,7 +135,7 @@ Summary: Introduces a holistic, managerial approach to identify business experie
 Type: Editorial/Opinion  <br />
 Summary: The editorial expresses Kennedy's view that when it comes to employment, the US has failed to live up to the promise of the Americans With Disabilities Act and that business is losing valuable human resources as a result. He encourages companies to be more inclusive by highlighting ways that several major companies profit from their proactive employment practices. 
 
-* [_Leaving no one behind: UNDP/UNV Talent Programme for Young Professionals with Disabilities_](http://www.undp.org/content/undp/en/home/news-centre/news/2017/leaving-no-one-behind-undp-unv-talent-programme-young-professionals-disabilities.html){:rel="nofollow"}.  <br />
+* [_Leaving no one behind: UNDP/UNV Talent Programme for Young Professionals with Disabilities_](https://www.unv.org/news/leaving-no-one-behind-undpunv-talent-programme-young-professionals-disabilities){:rel="nofollow"}.  <br />
 Type: Report  <br />
 Summary: The launch of the UNDP-UNV Talent Programme for Young Professionals with Disabilities at UNV headquarters in Bonn, Germany in 2017. The expectation is to reduce poverty and attain the sustainable development goals at the UN by providing a model for successful employment of people with disabilities in professional jobs.
  
@@ -191,7 +191,7 @@ Summary: Design is much more likely to be the source of exclusion than inclusion
 Type: Blog Post  <br />
 Summary: How the leadership style of Satya Nadella, influenced by his being a parent of children with disabilities has transformed company culture and improved Microsoft's relationships with its customers.
 
-* [_The Moment That Forever Changed Our Lives_](https://blogs.msdn.microsoft.com/accessibility/2017/10/21/satya-nadella-the-moment-that-forever-changed-our-lives/){:rel="nofollow"}. Nadella, S.; PowerShell Team Blog, LinkedIn, (2017).<br />
+* [_The Moment That Forever Changed Our Lives_](https://blogs.microsoft.com/accessibility/satya-nadella-the-moment-that-forever-changed-our-lives/){:rel="nofollow"}. Nadella, S.; PowerShell Team Blog, LinkedIn, (2017).<br />
 Type: Personal account   <br />
 Summary: Microsoft CEO in his own words.
 
