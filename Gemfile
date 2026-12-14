@@ -1,7 +1,7 @@
 source 'https://rubygems.org'
 
 # Generate an Atom feed of the news posts
-gem 'jekyll-feed', '~>0.17.0'
+gem 'jekyll-feed', '~>0.18.0'
 
 # Gems loaded irrespective of site configuration.
 group :jekyll_plugins do
