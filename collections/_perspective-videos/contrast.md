@@ -121,7 +121,7 @@ Select colors that provide sufficient contrast. There are tools to help check an
       <td>She looks at a navigation app on her phone.</td>
     </tr>
     <tr>
-      <td>Good design means sufficient contrast between foreground background and colors. That's not just text and images but links, icons, and buttons.</td>
+      <td>Good design means sufficient contrast between foreground and background colors. That's not just text and images but links, icons, and buttons.</td>
       <td>The app has a button with low contrast that changes to become clear.</td>
     </tr>
     <tr>
