@@ -89,7 +89,7 @@ footer: >
     -   [对比度（“色彩对比度”）](/test-evaluate/preliminary/#contrast)
 -   **用户故事：**
     -   [Lee,无法区分某些颜色（色盲）的网购者](/people-use-web/user-stories/archived/#shopper)
-    -   [Yun，患有低视力、手颤和轻度短期记忆丧失的退休人员](/people-use-web/user-stories/archived/#retiree)
+    -   [Yun：一位有低视力、手部震颤和轻度短期记忆减退的退休人员](/people-use-web/user-stories/archived/#retiree)
 -   **用户需要：**
     -   [低视力者无障碍要求](https://www.w3.org/TR/low-vision-needs/)
 -   **网页内容无障碍导则([WCAG概述](/standards-guidelines/wcag/)):**
