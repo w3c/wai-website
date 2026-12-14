@@ -93,7 +93,7 @@ footer: >
 -   **用户需要：**
     -   [低视力者无障碍要求](https://www.w3.org/TR/low-vision-needs/)
 -   **网页内容无障碍导则([WCAG概述](/standards-guidelines/wcag/)):**
-    -   [与 “对比”有关的成功标准](https://www.w3.org/WAI/WCAG21/quickref/?tags=contrast)
+    -   [与 “对比”有关的成功标准](https://www.w3.org/WAI/WCAG22/quickref/?tags=contrast)
 -   **移动适用性：**
     -   [仅用颜色传递信息](/standards-guidelines/shared-experiences/#color)
 
