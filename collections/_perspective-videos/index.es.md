@@ -52,7 +52,7 @@ La accesibilidad web es esencial para las personas con discapacidad y útil para
 
 ## Vídeos de perspectivas
 
--   [![]({{ "/content-images/perspective-videos/thumbnails/keyboard.jpg" | relative_url }}g)<br>Compatibilidad con teclado]({{ "/perspective-videos/keyboard/" | relative_url }})
+-   [![]({{ "/content-images/perspective-videos/thumbnails/keyboard.jpg" | relative_url }})<br>Compatibilidad con teclado]({{ "/perspective-videos/keyboard/" | relative_url }})
 -   [![]({{ "/content-images/perspective-videos/thumbnails/contrast.jpg" | relative_url }})<br>Colores y buen contraste]({{ "/perspective-videos/contrast/" | relative_url }})
 -   [![]({{ "/content-images/perspective-videos/thumbnails/layout.jpg" | relative_url }})<br>Disposición y diseño claros]({{ "/perspective-videos/layout/" | relative_url }})
 -   [![]({{ "/content-images/perspective-videos/thumbnails/speech.jpg" | relative_url }})<br>Texto a voz]({{ "/perspective-videos/speech/" | relative_url }})
