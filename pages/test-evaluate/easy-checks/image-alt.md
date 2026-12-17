@@ -72,7 +72,7 @@ Example images:
 To check other pages you need to add the ‘Check images’ link as a bookmark.
 
 1. Make sure your browser bookmarks bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}">Check images</a>
+2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check images</a>
 3. Visit the page you want to check
 4. Click on the ‘Check images’ link in your bookmarks
 

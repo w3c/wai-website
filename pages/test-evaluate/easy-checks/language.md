@@ -65,7 +65,7 @@ Click on the button below:
 To check other pages you need to add the check link as a bookmark.
 
 1. Make sure your browser bookmarks bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}">Check page language</a>
+2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page language</a>
 3. Visit the page you want to check
 4. Click on the ‘Check page language’ link in your bookmarks
 
