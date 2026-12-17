@@ -20,7 +20,7 @@ wcag_techniques:
 - H63
 
 metafooter: true
-last_updated: 2019-07-27
+last_updated: 2026-12-16
 editors:
   - Eric Eggert: "https://www.w3.org/People/yatil/"
   - Shadi Abou-Zahra: "https://www.w3.org/People/shadi/"
@@ -148,7 +148,7 @@ In the following code snippet, the headers for the header cells themselves have 
 ## Table with three headers related to each data cell
 {:.ex}
 
-In this example, table headers are used as subheadings to describe what the next section of the table is about. Without these headers, the information would be unclear. Using the `headers` attribute, all three headers can be properly associated with the data cell.
+In this example, table headers are used as subheadings to describe what the next section of the table is about. Without these headers, the information would be unclear. Using the `headers` attribute, all three headers can be properly associated with the data cell. Each location is its own `<tbody>` row group, and the location header uses `scope="rowgroup"`, so that header applies to the rows in its group.
 
 {::nomarkdown}
 {% include box.html type="start" title="Example" class="example" %}
@@ -176,7 +176,7 @@ In this example, table headers are used as subheadings to describe what the next
 </thead>
 <tbody>
     <tr>
-        <th id="par" class="span" colspan="5" scope="colgroup">
+        <th id="par" class="span" colspan="5" scope="rowgroup">
             Paris
         </th>
     </tr>
@@ -231,8 +231,10 @@ In this example, table headers are used as subheadings to describe what the next
             40
         </td>
     </tr>
+</tbody>
+<tbody>
     <tr>
-        <th id="rome" class="span" colspan="5" scope="colgroup">
+        <th id="rome" class="span" colspan="5" scope="rowgroup">
             Rome
         </th>
     </tr>
@@ -299,7 +301,9 @@ In this example, table headers are used as subheadings to describe what the next
 
 ~~~ html
 […]
-  <th id="par" colspan="5" scope="colgroup">Paris</th>
+<tbody>
+<tr>
+  <th id="par" colspan="5" scope="rowgroup">Paris</th>
 </tr>
 <tr>
   <th id="pbed1">1 bedroom</th>
