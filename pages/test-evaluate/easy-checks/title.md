@@ -36,7 +36,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="start" title="Page Contents" class="full" %}
 {:/}
 
-## What are Page Titles?
+## What are page titles?
 
 ![Example of webpage with title highlighted]({{ "/content-images/easy-checks/example-page-title.png" | relative_url }}){:.normal .right}
 
@@ -47,16 +47,19 @@ Page titles are:
 *   used for browser bookmarks/favorites
 *   read by screen readers
 
-## Why are Page Titles important?
+## Why are page titles important?
 
 The page title is the first information said by screen readers when opening a page. They help screen reader users understand what page is loading.
 
 Page titles are also reflected in the browser tabs names and assist screen reader users navigate among open tabs.
-## Checking Page Titles
 
-### Checking this page
+## What you will check
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+This Easy Check helps you determine whether a web page has a meaningful and unique page title.
+
+## Practice checking a page title
+
+This is just for practice so you can see what the check will look like on an accessible page.
 
 Click on the button below:
 
@@ -66,30 +69,42 @@ Click on the button below:
 </p>
 {:/}
 
-### Checking other pages
+## How to deactivate this tool
 
-To check other pages you need to add the check link as a bookmark.
+To remove the changes made by the tool, close the pop-up or refresh the web page.
 
-1. Make sure your browser bookmarks bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>
-3. Visit the page you want to check
-4. Click on the ‘Check page title’ link in your bookmarks
+## Add this tool to check other pages
+
+To check other pages, you need to add this Easy Check link as a bookmark.
+
+### Add using drag and drop
+
+1. Make sure your browser's bookmarks bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar
+2. Drag this link to your bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>
+
 
 {% include excol.html type="start" %}
-#### Add link using keyboard only
+### Add using keyboard only
 {% include excol.html type="middle" %}
-1. <button onclick="copyBookmarklet()">Copy script to clipboard</button>
-2. Make sure your browser bookmarks/favorites bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-3. Create a bookmark to this page using Ctrl/CMD+D
-4. Edit your bookmarks - this varies depending on browser and operating system. There is usually a menu option to manage your bookmarks
-5. Edit the newly added bookmark to this page
-6. Paste the script copied into the URL or Link field
+1. Select this button to <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
+2. Make sure your browser's bookmarks/favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
+3. Create a bookmark in your browser using Ctrl/CMD+D.
+4. Give the bookmark a name that identifies this Easy Check.
+5. Paste the copied code into the URL or Link field.
+6. Save the bookmark.
 {% include excol.html type="end" %}
+
+## Use this tool to check page titles
+
+After you have added this tool to your bookmarks:
+
+1. visit the page you want to check
+2. click on the ‘Check page title’ link in your bookmarks
 
 ### What to look for
 
-* Check that there is a title that adequately and briefly describes the content of the page
-* Check that the title on the page your are checking is different from other pages on the website
+* Check that the title adequately and briefly describes the content of the page.
+* Check that the title is different from other pages on the website.
 
 ### Tips
 
