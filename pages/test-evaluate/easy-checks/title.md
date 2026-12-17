@@ -42,16 +42,16 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 
 Page titles are:
 *   shown in the window title bar in some browsers
-*   shown in browsers' tabs when there are multiple web pages open
+*   shown in browsers' tabs
 *   shown in search engine results
 *   used for browser bookmarks/favorites
 *   read by screen readers
 
 ## Why are page titles important?
 
-The page title is the first information said by screen readers when opening a page. They help screen reader users understand what page is loading.
+The page title is the first information announced by screen readers when opening a page. It helps screen reader users understand what page is loading.
 
-Page titles are also reflected in the browser tabs names and assist screen reader users navigate among open tabs.
+Page titles are also reflected in the names of browser tabs and assist screen reader users in navigating among open tabs.
 
 ## What you will check
 
@@ -59,7 +59,7 @@ This Easy Check helps you determine whether a web page has a meaningful and uniq
 
 ## Practice checking a page title
 
-This is just for practice so you can see what the check will look like on an accessible page.
+To see how the tool works, try it on this page.
 
 Click on the button below:
 
@@ -75,19 +75,19 @@ To remove the changes made by the tool, close the pop-up or refresh the web page
 
 ## Add this tool to check other pages
 
-To check other pages, you need to add this Easy Check link as a bookmark.
+To check other pages, you need to add this tool to your browser bookmarks.
 
 ### Add using drag and drop
 
-1. Make sure your browser's bookmarks bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar
-2. Drag this link to your bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>
+1. Make sure your browser's bookmarks bar is showing. Ctrl+Shift+B (Windows) or Command+Shift+B (Mac) will usually toggle the bar.
+2. Drag this link to your bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>.
 
 
 {% include excol.html type="start" %}
 ### Add using keyboard only
 {% include excol.html type="middle" %}
-1. Select this button to <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
-2. Make sure your browser's bookmarks/favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
+1. Click <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
+2. Make sure your browser's bookmarks bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
 3. Create a bookmark in your browser using Ctrl/CMD+D.
 4. Give the bookmark a name that identifies this Easy Check.
 5. Paste the copied code into the URL or Link field.
@@ -108,7 +108,7 @@ After you have added this tool to your bookmarks:
 
 ### Tips
 
-There is flexibility on what makes a good page title. However, best practice is for the important and unique information to come first. This is called "front-loading".
+There are different ways to write a good page title. However, best practice is to put the most important and unique information first. This is called "front-loading".
 
 For example:
 
