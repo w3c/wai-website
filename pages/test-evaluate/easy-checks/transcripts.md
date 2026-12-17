@@ -24,14 +24,17 @@ footer: >
   </p>
 ---
 
-{::nomarkdown}
-{% include box.html type="end" %}
-{:/}
-
 {::options toc_levels="2" /}
 
 {::nomarkdown}
 {% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
+-   TOC is created automatically.
+{:toc}
+
+{::nomarkdown}
+{% include_cached toc.html type="end" %}
 {:/}
 
 ## What are Transcripts?

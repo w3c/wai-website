@@ -1,3 +1,4 @@
+---
 title: "Easy Checks: Quick reference and tools"
 permalink: /test-evaluate/easy-checks/list/
 ref: /test-evaluate/easy-checks/list/
@@ -21,16 +22,19 @@ footer: >
     ACKNOWLEDGEMENTS<br>
     Developed by the <a href="https://www.w3.org/WAI/EO/">Education and Outreach Working Group (EOWG)</a>. Updated as part of the <a href="https://www.w3.org/WAI/about/projects/wai-coop/">WAI-CooP project</a>, co-funded by the European Commission.
   </p>
-  ---
-
-{::nomarkdown}
-{% include box.html type="end" %}
-{:/}
+---
 
 {::options toc_levels="2" /}
 
 {::nomarkdown}
 {% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
+-   TOC is created automatically.
+{:toc}
+
+{::nomarkdown}
+{% include_cached toc.html type="end" %}
 {:/}
 
 
