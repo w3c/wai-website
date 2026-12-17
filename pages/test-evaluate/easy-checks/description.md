@@ -24,6 +24,16 @@ footer: >
   </p>
 ---
 
+{::nomarkdown}
+{% include box.html type="end" %}
+{:/}
+
+{::options toc_levels="2" /}
+
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
 ## What is Audio Description?
 
 Description of visual information is called _audio description_, _video description_, or _described video_ in different countries.

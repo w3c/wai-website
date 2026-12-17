@@ -26,6 +26,16 @@ footer: >
 bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-styles,%23wai-info-box%22).forEach(a=%3E{a.remove()}),document.querySelector(%22body%22).insertAdjacentHTML(%22afterbegin%22,%22%3Cstyle%20id='wai-styles'%3E%23wai-info-box{z-index:1000;color:black;font-family:Noto%20Sans,Trebuchet%20MS,Helvetica%20Neue,Arial,sans-serif;border:solid%201px%20%23ddd;background-color:%23fff;box-shadow:0%204px%208px%200%20rgba(0,0,0,0.2),0%206px%2020px%200%20rgba(0,0,0,0.19);}%23wai-info-box%20header{font-weight:700;background-color:%23f2f2f2;color:%23005a6a;padding:8px%2016px;}%23wai-info-box%20header%20a{float:right;text-decoration:none}%23wai-info-box%20div{padding:8px%2016px;}.wai-more-info{position:fixed;bottom:5em;right:5em}}%3C/style%3E%22);for(const%20b%20of%20document.querySelectorAll(%22a[href],button,select,input:not([type=%27hidden%27]),textarea,summary,details,area,[tabindex],[contenteditable]:not([contenteditable=%27false%27])%22)){b.setAttribute(%22data-style%22,b.getAttribute(%22style%22));let%20c=%22%22;b.style.transition=%22none%22,b.focus();let%20d=getComputedStyle(b);for(var%20a=0;a%3Cd.length;a++)c+=d[a]+%22:%22+d.getPropertyValue(d[a])+%22;%22;b.setAttribute(%22style%22,c)}document.querySelector(%22body%22).insertAdjacentHTML(%22beforeend%22,%22%3Caside%20id=%27wai-info-box%27%20class=%27wai-more-info%27%3E%3Cheader%3EFind%20out%20more%3Ca%20href=javascript:document.querySelectorAll(%27%23wai-styles,%23wai-info-box%27).forEach(function(el){el.remove()});document.querySelectorAll(%27[data-style]%27).forEach(function(el){el.setAttribute(%27style%27,el.getAttribute(%27data-style%27))});%20aria-label=dismiss%3EX%3C/a%3E%3C/header%3E%3Cdiv%3E%3Ca%20href=%27https://w3.org/wai/test-evaluate/easy-checks/keyboard-focus/%27%3EChecking%20Keyboard%20Focus%3C/a%3E%3C/div%3E%3C/aside%3E%22)}();
 ---
 
+{::nomarkdown}
+{% include box.html type="end" %}
+{:/}
+
+{::options toc_levels="2" /}
+
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
 ## What is Keyboard Focus?
 
 ![Example of navigation field showing visible keyboard focus]({{ "/content-images/easy-checks/example-keyboard-focus.png" | relative_url }}){:.normal .right}

@@ -24,6 +24,15 @@ footer: >
   </p>
 ---
 
+{::nomarkdown}
+{% include box.html type="end" %}
+{:/}
+
+{::options toc_levels="2" /}
+
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
 
 ## What is Zoom?
 
