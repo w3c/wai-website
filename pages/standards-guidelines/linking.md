@@ -38,10 +38,10 @@ This page provides general guidance on how to reference and link to guidelines a
 
 In most cases, it is best to link to  the Overview page instead of the technical specification because **the Overview page provides an introduction, links to related documents, and the status of revisions in progress**. Overview pages include:
 
-- **WCAG 2 Overview** for Web Content Accessibility Guidelines [https://www.w3.org/WAI/intro/wcag](/standards-guidelines/wcag/)
-- **Authoring Tool Accessibility Guidelines (ATAG) Overview** [https://www.w3.org/WAI/intro/atag](/standards-guidelines/atag/)
-- **User Agent Accessibility Guidelines (UAAG) Overview** [https://www.w3.org/WAI/intro/uaag](/standards-guidelines/uaag/)
-- **WAI-ARIA Overview** for Accessible Rich Internet Applications [https://www.w3.org/WAI/intro/aria](/standards-guidelines/aria/)
+- [**WCAG 2 Overview**](/standards-guidelines/wcag/) for Web Content Accessibility Guidelines `https://www.w3.org/WAI/intro/wcag`
+- [**Authoring Tool Accessibility Guidelines (ATAG) Overview**](/standards-guidelines/atag/) `https://www.w3.org/WAI/intro/atag`
+- [**User Agent Accessibility Guidelines (UAAG) Overview**](/standards-guidelines/uaag/) `https://www.w3.org/WAI/intro/uaag`
+- [**WAI-ARIA Overview**](/standards-guidelines/aria/) for Accessible Rich Internet Applications `https://www.w3.org/WAI/intro/aria`
 
 ## Referencing Guidelines and Other Technical Specifications {#trs}
 
@@ -51,10 +51,10 @@ WAI's technical specifications (WCAG, WAI-ARIA, and the others listed above)  us
 
 To link to the latest completed version,**do not include a number**. For example:
 
-- Web Content Accessibility Guidelines (WCAG) [https://www.w3.org/TR/WCAG/](https://www.w3.org/TR/WCAG/)
-- Authoring Tool Accessibility Guidelines (ATAG) [https://www.w3.org/TR/ATAG/](https://www.w3.org/TR/ATAG/)
-- User Agent Accessibility Guidelines (UAAG) [https://www.w3.org/TR/UAAG/](https://www.w3.org/TR/UAAG/)
-- Accessible Rich Internet Applications (WAI-ARIA) [https://www.w3.org/TR/wai-aria/](https://www.w3.org/TR/wai-aria/)
+- [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/TR/WCAG/) `https://www.w3.org/TR/WCAG/`
+- [Authoring Tool Accessibility Guidelines (ATAG)](https://www.w3.org/TR/ATAG/) `https://www.w3.org/TR/ATAG/`
+- [User Agent Accessibility Guidelines (UAAG)](https://www.w3.org/TR/UAAG/) `https://www.w3.org/TR/UAAG/`
+- [Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/TR/wai-aria/) `https://www.w3.org/TR/wai-aria/`
 
 **Note:**
 
@@ -65,10 +65,10 @@ To link to the latest completed version,**do not include a number**. For example
 
 We recommend that you reference the latest version <em>without</em> a number as explained above, unless there is a  reason to reference a specific version. To link to a specific version, include the version number, for example:
 
-- Web Content Accessibility Guidelines (WCAG) 2.2 [https://www.w3.org/TR/WCAG22/](https://www.w3.org/TR/WCAG22/)
--  Accessible Rich Internet Applications (WAI-ARIA) 1.2 [https://www.w3.org/TR/wai-aria-1.2/](https://www.w3.org/TR/wai-aria-1.2/)
-- Authoring Tool Accessibility Guidelines (ATAG) 2.0 [https://www.w3.org/TR/ATAG20/](https://www.w3.org/TR/ATAG20/)
-- User Agent Accessibility Guidelines (UAAG) 2.0 [https://www.w3.org/TR/UAAG20/](https://www.w3.org/TR/UAAG20/)
+- [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) `https://www.w3.org/TR/WCAG22/`
+-  [Accessible Rich Internet Applications (WAI-ARIA) 1.2](https://www.w3.org/TR/wai-aria-1.2/) `https://www.w3.org/TR/wai-aria-1.2/`
+- [Authoring Tool Accessibility Guidelines (ATAG) 2.0](https://www.w3.org/TR/ATAG20/) `https://www.w3.org/TR/ATAG20/`
+- [User Agent Accessibility Guidelines (UAAG) 2.0](https://www.w3.org/TR/UAAG20/) `https://www.w3.org/TR/UAAG20/`
 
 ### Links to the technical specification _and_ the Overview page
 
@@ -115,9 +115,9 @@ Even when linking to the standard, it is usually good to include a link to the O
 
 While the standards listed above will not change once they are completed, most of the the supporting  material that is advisory will be updated. Supporting technical material is usually published as WAI Resources. This includes:
 
-- Understanding WCAG [https://www.w3.org/WAI/WCAG22/Understanding/](https://www.w3.org/WAI/WCAG22/Understanding/)
-- Techniques for WCAG [https://www.w3.org/WAI/WCAG22/Techniques/](https://www.w3.org/WAI/WCAG22/Techniques/)
-- <abbr title="Accessible Rich Internet Applications">ARIA</abbr> Authoring Practices Guide (APG) [https://www.w3.org/WAI/ARIA/apg/](https://www.w3.org/WAI/ARIA/apg/)
+- [Understanding WCAG](https://www.w3.org/WAI/WCAG22/Understanding/) `https://www.w3.org/WAI/WCAG22/Understanding/`
+- [Techniques for WCAG](https://www.w3.org/WAI/WCAG22/Techniques/) `https://www.w3.org/WAI/WCAG22/Techniques/`
+- [<abbr title="Accessible Rich Internet Applications">ARIA</abbr> Authoring Practices Guide (APG)](https://www.w3.org/WAI/ARIA/apg/) `https://www.w3.org/WAI/ARIA/apg/`
 
 **The content at these URIs will change when they are updated.** In most cases, you should not include numbers in these links, so that your links provide the latest information and best practices.
 
