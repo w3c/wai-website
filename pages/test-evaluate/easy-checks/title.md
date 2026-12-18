@@ -60,7 +60,7 @@ Page titles are also reflected in the browser tabs names and assist screen reade
 
 This check will help you review the title of a page to make sure that it is meaningful. You can also check across a few pages to ensure that the titles are unique.
 
-## Practice checking a page title
+### Practice checking a page title
 
 To see how the tool works, try it on this page.
 
