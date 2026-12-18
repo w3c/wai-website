@@ -19,7 +19,7 @@ wcag_techniques:
 - H39
 
 metafooter: true
-last_updated: 2019-07-27
+last_updated: 2026-12-16
 editors:
   - Eric Eggert: "https://www.w3.org/People/yatil/"
   - Shadi Abou-Zahra: "https://www.w3.org/People/shadi/"
@@ -144,7 +144,7 @@ If implemented this way, the summary is available to visual users as well.
   </thead>
   <tbody>
     <tr>
-      <th id="par" class="span" colspan="5" scope="colgroup"> Paris </th>
+      <th id="par" class="span" colspan="5" scope="rowgroup"> Paris </th>
     </tr>
     <tr>
       <th headers="par" id="pbed1"> 1 bedroom </th>
@@ -167,8 +167,10 @@ If implemented this way, the summary is available to visual users as well.
       <td headers="par pbed3 chal"> 15 </td>
       <td headers="par pbed3 villa"> 40 </td>
     </tr>
+  </tbody>
+  <tbody>
     <tr>
-      <th id="rome" class="span" colspan="5" scope="colgroup"> Rome </th>
+      <th id="rome" class="span" colspan="5" scope="rowgroup"> Rome </th>
     </tr>
     <tr>
       <th id="rbed1" headers="rome"> 1 bedroom </th>

@@ -34,7 +34,7 @@ github:
 </thead>
 <tbody>
     <tr>
-        <th id="par" class="span" colspan="5" scope="colgroup">
+        <th id="par" class="span" colspan="5" scope="rowgroup">
             Paris
         </th>
     </tr>
@@ -89,8 +89,10 @@ github:
             40
         </td>
     </tr>
+</tbody>
+<tbody>
     <tr>
-        <th id="rome" class="span" colspan="5" scope="colgroup">
+        <th id="rome" class="span" colspan="5" scope="rowgroup">
             Rome
         </th>
     </tr>
