@@ -72,7 +72,6 @@ Click on the button below:
 </p>
 {:/}
 
-## How to deactivate this tool
 
 To remove the changes made by the tool, close the pop-up or refresh the web page.
 
