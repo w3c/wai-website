@@ -73,7 +73,7 @@ Click on the button below:
 {:/}
 
 
-To remove the changes made by the tool, close the pop-up or refresh the web page.
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ## Add this tool to check other pages
 
