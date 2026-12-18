@@ -87,7 +87,7 @@ To check other pages you need to add the check link as a bookmark.
 
 * Tip: [Ensure that interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
 * [Functionality is available from a keyboard](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
-* [Understanding 2.4.7: Focus Visible](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible)
+* [Understanding 2.4.7: Focus Visible (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/focus-visible)
 
 <script>
   function copyBookmarklet() {
