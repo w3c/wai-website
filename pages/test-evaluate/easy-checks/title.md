@@ -56,9 +56,9 @@ The page title is the first information said by screen readers when opening a pa
 
 Page titles are also reflected in the browser tabs names and assist screen reader users navigate among open tabs.
 
-## What you will check
+## Checking page titles
 
-This Easy Check helps you determine whether a web page has a meaningful and unique page title.
+This check helps you determine whether a web page has a meaningful and unique page title.
 
 ## Practice checking a page title
 
