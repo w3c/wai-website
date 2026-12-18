@@ -245,7 +245,7 @@ Provide distinct styles for interactive elements, such as links and buttons, to 
     <figure>
       <figcaption>{% include_cached icon.html name="check-circle" label="OK" %} Style links to stand out from text</figcaption>
       <div>
-        <p>Some people can't use a mouse and use only a <a href="javascript:return false;" aria-label="Link is styled to stand out from main text">keyboard to navigate</a> through web pages.</p>
+        <p>Some people can't use a mouse and use only a <a href="javascript:return false;" aria-describedby="link-style-description-default">keyboard to navigate</a><span id="link-style-description-default" hidden>Link is styled to stand out from main text</span> through web pages.</p>
         <p>It is important that users can reach all interactive elements using the keyboard, and that it is clear which element has focus.</p>
         <p>Visible keyboard focus could be a border or highlight that moves as you tab through the web page.</p>
       </div>
@@ -255,19 +255,19 @@ Provide distinct styles for interactive elements, such as links and buttons, to 
     <figure class="hover">
       <figcaption>{% include_cached icon.html name="check-circle" label="OK" %} Mouse hover style</figcaption>
       <div>
-        <p style="text-align: center; position:relative;"><a href="javascript:return false;" aria-label="Link is styled with a subtle background to highlight hover state" style="color: #850BAC; background-color: rgba(253, 247, 15, 0.3)">keyboard to navigate</a><img src="/WAI/content-images/tips/pointer.png" style="position: absolute; left: 50%; top:1em;" width="20" alt=""></p>
+        <p style="text-align: center; position:relative;"><a href="javascript:return false;" aria-describedby="link-style-description-hover" style="color: #850BAC; background-color: rgba(253, 247, 15, 0.3)">keyboard to navigate</a><span id="link-style-description-hover" hidden>Link is styled with a subtle background to highlight hover state</span><img src="/WAI/content-images/tips/pointer.png" style="position: absolute; left: 50%; top:1em;" width="20" alt=""></p>
       </div>
     </figure>
     <figure class="keyboard">
       <figcaption>{% include_cached icon.html name="check-circle" label="OK" %} Keyboard focus style</figcaption>
       <div>
-        <p style="text-align: center; position:relative;"><a href="javascript:return false;" aria-label="Link is styled with a stronger version of the hover style to make it stand out" style="color: #850BAC; background-color: #fdf70f">keyboard to navigate</a></p>
+        <p style="text-align: center; position:relative;"><a href="javascript:return false;" aria-describedby="link-style-description-focus" style="color: #850BAC; background-color: #fdf70f">keyboard to navigate</a><span id="link-style-description-focus" hidden>Link is styled with a stronger version of the hover style to make it stand out</span></p>
       </div>
     </figure>
     <figure class="active">
       <figcaption>{% include_cached icon.html name="check-circle" label="OK" %} Touch or click style</figcaption>
       <div>
-        <p style="text-align: center; position:relative;"><a href="javascript:return false;" aria-label="Link is given a strong styling to show an action will occur" style="background: #850BAC; color: #f4f4f4">keyboard to navigate</a><img src="/WAI/content-images/tips/pointer.png" style="position: absolute; left: 50%; top:1em;" width="20" alt=""></p>
+        <p style="text-align: center; position:relative;"><a href="javascript:return false;" aria-describedby="link-style-description-active" style="background: #850BAC; color: #f4f4f4">keyboard to navigate</a><span id="link-style-description-active" hidden>Link is given a strong styling to show an action will occur</span><img src="/WAI/content-images/tips/pointer.png" style="position: absolute; left: 50%; top:1em;" width="20" alt=""></p>
       </div>
     </figure>
   </div>
