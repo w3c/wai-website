@@ -79,8 +79,8 @@ Note that this check does not identify language changes within a page.
 
 ## Learn more
 
-* [Understanding 3.1.1: Language of Page](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html)
-* [Understanding 3.1.2: Language of Parts](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)
+* [Understanding 3.1.1: Language of Page (Level A)](https://www.w3.org/WAI/WCAG22/Understanding/language-of-page.html)
+* [Understanding 3.1.2: Language of Parts (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts)
 
 <script>
   function copyBookmarklet() {

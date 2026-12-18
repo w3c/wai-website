@@ -90,7 +90,7 @@ The wording of the link doesn't matter too much as long as the purpose is clear.
 
 ## Learn more
 
-* [Understanding 2.4.1: Bypass Blocks](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html)
+* [Understanding 2.4.1: Bypass Blocks (Level A)](https://www.w3.org/WAI/WCAG22/Understanding/bypass-blocks.html)
 
 <script>
   function copyBookmarklet() {

@@ -68,4 +68,4 @@ The exact text does not have to be included. However, all of the information in 
 
 * [User Experiences and Benefits to Organizations, in Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/users-orgs/)
 * [Description of Visual Information, in Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/description/)
-* [Understanding 1.2.5: Audio Description (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html)
+* [Understanding 1.2.5: Audio Description (Prerecorded) (Level AA)](https://www.w3.org/WAI/WCAG22/Understanding/audio-description-prerecorded.html)
