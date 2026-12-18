@@ -77,7 +77,7 @@ To remove the changes made when running the check, close the pop-up or refresh t
 
 ### Checking other pages
 
-To check other pages, you need to add this tool to your browser bookmarks.
+To check other pages, you need to add this tool to your browser bookmarks or favorites.
 
 ### Add using drag and drop
 
