@@ -75,7 +75,7 @@ Click on the button below:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
-## Add this tool to check other pages
+### Checking other pages
 
 To check other pages, you need to add this tool to your browser bookmarks.
 
