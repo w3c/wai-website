@@ -52,7 +52,7 @@ Page titles are:
 
 ## Why are page titles important?
 
-The page title is the first information announced by screen readers when opening a page. It helps screen reader users understand what page is loading.
+The page title is the first information said by screen readers when opening a page. They help screen reader users understand what page is loading.
 
 Page titles are also reflected in the names of browser tabs and assist screen reader users in navigating among open tabs.
 
