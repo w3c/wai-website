@@ -11,13 +11,13 @@
 
     function downloadJSAtOnload() {
       var element = document.createElement("script");
-      element.src = "/WAI/assets/scripts/main.js?1797522758224379423";
+      element.src = "/WAI/assets/scripts/main.js?1797605545901980233";
       document.body.appendChild(element);
     }
 
     window.addEventListener("load", downloadJSAtOnload, false);
   </script>
-  <link rel="stylesheet" href="/WAI/assets/css/style.css?1797522758224379423"><title> Quantity Spin Button Example | APG | WAI | W3C</title><!-- Begin Jekyll SEO tag v2.8.0 -->
+  <link rel="stylesheet" href="/WAI/assets/css/style.css?1797605545901980233"><title> Quantity Spin Button Example | APG | WAI | W3C</title><!-- Begin Jekyll SEO tag v2.8.0 -->
 <meta name="generator" content="Jekyll v4.4.1" />
 <meta property="og:title" content="Quantity Spin Button Example" />
 <meta name="author" content="W3C Web Accessibility Initiative (WAI)" />
@@ -488,9 +488,22 @@ h2#sidebar-header {
                 clarifying the meaning of each button’s icon.
               </li>
               <li>
-                Use an invisible live region to announce the updated value
-                when pressed. The live region empties its contents after 3
-                seconds to avoid leaving stale content in the document.
+                Announce the updated spin button value using one of these two
+                techniques:
+                <ul>
+                  <li>
+                    By calling the JavaScript
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/API/Element/ariaNotify"><code>ariaNotify(announcement)</code></a>
+                    method. This technique is implemented as a progressive
+                    enhancement only after dynamically confirming that
+                    <code>ariaNotify</code> is supported by the user’s browser.
+                  </li>
+                  <li>
+                    Otherwise, by injecting the updated value into an invisible
+                    live region. The live region empties its contents after 3
+                    seconds to avoid leaving stale content in the document.
+                  </li>
+                </ul>
               </li>
               <li>
                 Are excluded from the page <kbd>Tab</kbd> sequence with
@@ -500,6 +513,16 @@ h2#sidebar-header {
               <li>
                 Can be activated with voice control by speaking a command such
                 as <q>Click add adult</q>.
+              </li>
+            </ul>
+          </li>
+          <li>
+            When a spin button’s value is changed:
+            <ul>
+              <li>
+                Its
+                <a href="https://w3c.github.io/aria/#aria-valuenow" class="property-reference"><code>aria-valuenow</code> attribute</a>
+                is updated to reflect the new integer value.
               </li>
             </ul>
           </li>
@@ -733,7 +756,7 @@ https://github.com/w3c/aria-practices/edit/main/content/patterns/spinbutton/exam
 
   
   <footer id="wai-site-footer" class="page-footer default-grid" aria-label="Page">
-    <div class="inner"style="-ms-grid-column: 2; -ms-grid-column-span: 8; grid-column: 2 / 8;">      <div class='example-page-footer'>        <p><a href='https://github.com/orgs/w3c/projects/143'>View issues related to this example</a></p>        <p>Page last updated: 28 October 2025</p>      </div>    </div>
+    <div class="inner"style="-ms-grid-column: 2; -ms-grid-column-span: 8; grid-column: 2 / 8;">      <div class='example-page-footer'>        <p><a href='https://github.com/orgs/w3c/projects/143'>View issues related to this example</a></p>        <p>Page last updated: 30 September 2026</p>      </div>    </div>
   </footer>
   <footer class="w3c-global-footer wai-global-footer default-grid" aria-label="Site">
   <div class="inner">
@@ -784,9 +807,9 @@ https://github.com/w3c/aria-practices/edit/main/content/patterns/spinbutton/exam
   </div>
 </footer>
 <!-- Details4Everybody -->
-<script src="/WAI/assets/scripts/details4everybody.js?1797522758224379423"></script>
+<script src="/WAI/assets/scripts/details4everybody.js?1797605545901980233"></script>
 <!-- SVG4Everybody -->
-<script src="/WAI/assets/scripts/svg4everybody.js?1797522758224379423"></script>
+<script src="/WAI/assets/scripts/svg4everybody.js?1797605545901980233"></script>
 <script>
   svg4everybody();
 </script><script>

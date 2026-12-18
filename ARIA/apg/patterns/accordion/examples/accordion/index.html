@@ -11,13 +11,13 @@
 
     function downloadJSAtOnload() {
       var element = document.createElement("script");
-      element.src = "/WAI/assets/scripts/main.js?1797522758224379423";
+      element.src = "/WAI/assets/scripts/main.js?1797605545901980233";
       document.body.appendChild(element);
     }
 
     window.addEventListener("load", downloadJSAtOnload, false);
   </script>
-  <link rel="stylesheet" href="/WAI/assets/css/style.css?1797522758224379423"><title> Accordion Example | APG | WAI | W3C</title><!-- Begin Jekyll SEO tag v2.8.0 -->
+  <link rel="stylesheet" href="/WAI/assets/css/style.css?1797605545901980233"><title> Accordion Example | APG | WAI | W3C</title><!-- Begin Jekyll SEO tag v2.8.0 -->
 <meta name="generator" content="Jekyll v4.4.1" />
 <meta property="og:title" content="Accordion Example" />
 <meta name="author" content="W3C Web Accessibility Initiative (WAI)" />
@@ -278,6 +278,8 @@ h2#sidebar-header {
                 
                 <li><a href="#ex_label">Example</a></li>
                 
+                <li><a href="#accessibilityfeatures">Accessibility Features</a></li>
+                
                 <li><a href="#kbd_label">Keyboard Support</a></li>
                 
                 <li><a href="#rps_label">Role, Property, State, and Tabindex Attributes</a></li>
@@ -490,6 +492,20 @@ h2#sidebar-header {
       </section>
 
       <section>
+        <h2 id="accessibilityfeatures">Accessibility Features</h2>
+        <ul>
+          <li>
+            If a user has enabled a device setting that reflects a preference for reduced motion via the
+            <a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion">prefers-reduced-motion CSS media feature</a>,
+            animation does not occur when opening or closing a panel.
+          </li>
+          <li>
+            To prevent content from being in the page tab sequence and screen reader reading order while the panel that contains the content is animating closed, the panel content is hidden before the space it occupies animates away.
+          </li>
+        </ul>
+      </section>
+
+      <section>
         <h2 id="kbd_label">Keyboard Support</h2>
         <div class="table-wrap"><table aria-labelledby="kbd_label" class="def">
           <thead>
@@ -636,7 +652,7 @@ https://github.com/w3c/aria-practices/edit/main/content/patterns/accordion/examp
 
   
   <footer id="wai-site-footer" class="page-footer default-grid" aria-label="Page">
-    <div class="inner"style="-ms-grid-column: 2; -ms-grid-column-span: 8; grid-column: 2 / 8;">      <div class='example-page-footer'>        <p><a href='https://github.com/orgs/w3c/projects/127'>View issues related to this example</a></p>        <p>Page last updated: 20 January 2026</p>      </div>    </div>
+    <div class="inner"style="-ms-grid-column: 2; -ms-grid-column-span: 8; grid-column: 2 / 8;">      <div class='example-page-footer'>        <p><a href='https://github.com/orgs/w3c/projects/127'>View issues related to this example</a></p>        <p>Page last updated: 16 December 2026</p>      </div>    </div>
   </footer>
   <footer class="w3c-global-footer wai-global-footer default-grid" aria-label="Site">
   <div class="inner">
@@ -687,9 +703,9 @@ https://github.com/w3c/aria-practices/edit/main/content/patterns/accordion/examp
   </div>
 </footer>
 <!-- Details4Everybody -->
-<script src="/WAI/assets/scripts/details4everybody.js?1797522758224379423"></script>
+<script src="/WAI/assets/scripts/details4everybody.js?1797605545901980233"></script>
 <!-- SVG4Everybody -->
-<script src="/WAI/assets/scripts/svg4everybody.js?1797522758224379423"></script>
+<script src="/WAI/assets/scripts/svg4everybody.js?1797605545901980233"></script>
 <script>
   svg4everybody();
 </script><script>
