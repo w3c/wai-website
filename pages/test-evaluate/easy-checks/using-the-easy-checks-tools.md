@@ -60,7 +60,6 @@ You only need to do this once for each bookmarklet. You can then use it whenever
 
 Each relevant check provides instructions for adding its bookmarklet to your browser, including how to do this using a keyboard.
 
-All Easy Checks bookmarklets are also available from Easy Checks: Quick reference[LINK].
 
 ### Using a bookmarklet
 
