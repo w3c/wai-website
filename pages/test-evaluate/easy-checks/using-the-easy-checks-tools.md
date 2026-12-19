@@ -43,7 +43,6 @@ There are many ways to check for web accessibility issues. These checks cover ju
 - manually check content, such as captions and transcripts
 - use a bookmarklets to show accessibility features and help you identify issues
 
-Each Easy Check provides instructions on what to check, which tools to use, and how to interpret the results.
 
 ## About bookmarklets 
 
