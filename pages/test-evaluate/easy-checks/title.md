@@ -79,7 +79,7 @@ To remove the changes made when running the check, close the pop-up or refresh t
 
 To check other pages, you need to add this tool to your browser bookmarks or favorites.
 
-### Add using drag and drop
+To check other pages you need to add the check link as a bookmark or favorite.
 
 1. Make sure your browser's bookmarks bar is showing. Ctrl+Shift+B (Windows) or Command+Shift+B (Mac) will usually toggle the bar.
 2. Drag this link to your bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>.
