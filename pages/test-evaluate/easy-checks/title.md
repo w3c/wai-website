@@ -81,7 +81,7 @@ To check other pages, you need to add this tool to your browser bookmarks or fav
 
 To check other pages you need to add the check link as a bookmark or favorite.
 
-1. Make sure your browser's bookmarks bar is showing. Ctrl+Shift+B (Windows) or Command+Shift+B (Mac) will usually toggle the bar.
+1. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
 2. Drag this link to your bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>.
 
 
