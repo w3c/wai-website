@@ -54,7 +54,7 @@ Page titles are:
 
 The page title is the first information said by screen readers when opening a page. They help screen reader users understand what page is loading.
 
-Page titles are also reflected in the browser tabs names and assist screen reader users navigate among open tabs.
+Page titles are also reflected in the browser tabs' names and assist screen reader users navigate among open tabs.
 
 ## Checking page titles
 
