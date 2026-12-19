@@ -70,7 +70,9 @@ There are many things that designers and developers can do to:
 * avoid accessibility barriers that exclude people from using their products
 * optimize the user experience of people with cognitive and learning disabilities
 
-Specific examples of cognitive and learning disabilities and examples of accessibility barriers are in this section of "How People with Disabilities Use the Web: Diverse Abilities and Barriers": [Cognitive and learning](/people-use-web/abilities-barriers/#cognitive).
+Specific examples of cognitive and learning disabilities and examples of accessibility barriers are in this section of "How People with Disabilities Use the Web: Diverse Abilities and Barriers": [Cognitive and learning](/people-use-web/abilities-barriers/cognitive/).
+
+For an example of how cognitive and learning disabilities affect web use, see [Stefan, student with attention deficit hyperactivity disorder and dyslexia](/people-use-web/user-stories/story-eight/).
 
 ## Cognitive Accessibility in W3C Standards
 
