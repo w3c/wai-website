@@ -48,7 +48,7 @@ There are many ways to check for web accessibility issues. These checks cover ju
 
 Many of the checks use "bookmarklets" to make it easier for the find accessibility issues.
 
-A bookmarklet is a special type of browser bookmark that contains a small program written in JavaScript. Unlike a regular bookmark that takes you to a web page, a bookmarklet performs an action on the page you are viewing.
+A bookmarklet is a browser bookmark that contains a small script. Unlike a regular bookmark that takes you to a web page, the script in a bookmarklet performs an action on the page you are viewing.
 
 For example, an Easy Checks bookmarklet might reveal the heading structure of a web page, display the alternative text associated with images, or identify required form fields.
 
