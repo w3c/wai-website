@@ -52,17 +52,17 @@ Page titles are:
 
 ## Why are page titles important?
 
-The page title is the first information said by screen readers when opening a page. They help screen reader users understand what page is loading.
+The page title is the first information read out by screen readers when opening a page. They help screen reader users understand what page is loading.
 
-Page titles are also reflected in the browser tabs' names and assist screen reader users navigate among open tabs.
+Page titles are also reflected in the browser tabs' names and assist screen reader users to navigate among open tabs.
 
 ## Checking page titles
 
-This check will help you review the title of a page to make sure that it is meaningful. You can also check across a few pages to ensure that the titles are unique.
+This check will help you review the title of a page to make sure that it's meaningful. You can also check across a few pages to ensure that the titles are unique.
 
 ### Practice checking a page title
 
-To see how the tool works, try it on this page.
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -71,7 +71,6 @@ Click on the button below:
   <a class="button active" href="{{ page.bookmarklet }}">Check page title on this page</a>
 </p>
 {:/}
-
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
@@ -89,10 +88,10 @@ To check other pages you need to add the check link as a bookmark or favorite.
 {% include excol.html type="middle" %}
 1. Click <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
 2. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
-3. Create a bookmark to this page using Ctrl/CMD+D
-4. Edit your bookmarks - this varies depending on browser and operating system. There is usually a menu option to manage your bookmarks
-5. Edit the newly added bookmark to this page
-6. Paste the script copied into the URL or Link field
+3. Create a bookmark to this page using Ctrl/CMD+D.
+4. Edit your bookmarks — this varies depending on the browser and operating system. There is usually a menu option to manage your bookmarks.
+5. Edit the newly added bookmark to this page.
+6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
 
 ### What to look for
@@ -106,7 +105,7 @@ There is flexibility on what makes a good page title. However, best practice is 
 
 For example:
 
-* Poor titles:
+* Poor page titles:
   * Welcome to home page of Acme Web Solutions, Inc.
   * Acme Web Solutions, Inc. - About Us
   * Acme Web Solutions, Inc. - Contact Us
