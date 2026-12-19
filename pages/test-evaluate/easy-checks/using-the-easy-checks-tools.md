@@ -1,6 +1,6 @@
 ---
 title: "About easy checks"
-permalink: /test-evaluate/easy-checks/using/
+permalink: /test-evaluate/easy-checks/about/
 ref: /test-evaluate/easy-checks/using/
 nav_title: "Using the Easy Checks Tools"
 lang: en
