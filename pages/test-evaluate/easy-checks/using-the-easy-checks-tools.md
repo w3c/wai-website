@@ -75,7 +75,7 @@ These bookmarklets are all self-contained. All the code they need to work is inc
 
 Some JavaScript tools use shared code hosted on external servers, often through content delivery networks (CDNs). If this code is compromised, harmful code could be introduced into the tools that use it.
 
-The Easy Checks bookmarklets do not use externally hosted code, avoiding this security risk.
+These bookmarklets do not use externally hosted code, avoiding this security risk.
 
 ### Privacy
 
