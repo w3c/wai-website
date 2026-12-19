@@ -54,7 +54,7 @@ For example, a bookmarklet might reveal the heading structure of a web page, dis
 
 ### Adding a bookmarklet to your browser
 
-To use a bookmarklet on other web pages, you first need to save it as a bookmark in your browser.
+To use a bookmarklet on other web pages, you first need to save it as a bookmark or favorite in your browser.
 
 You only need to do this once for each bookmarklet. You can then use it whenever you want to carry out that check on a web page.
 
