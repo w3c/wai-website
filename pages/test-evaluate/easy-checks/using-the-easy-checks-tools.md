@@ -67,7 +67,7 @@ Once you have added a bookmarklet to your browser, open the web page you want to
 
 Follow the guidance on what to look for in the relevant check to interpret the results.
 
-Any changes made by a bookmarklet are temporary and affect only the page as displayed in your browser. They do not change the website itself. Reloading the page removes these changes.
+Any changes made by a bookmarklet are temporary and affect only the page as displayed in your browser. They do not change the website itself. Closing the pop-up or reloading the page removes these changes.
 
 ## Security, privacy, and use on restricted networks
 
