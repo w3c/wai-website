@@ -65,7 +65,7 @@ Each relevant check provides instructions for adding its bookmarklet to your bro
 
 Once you have added a bookmarklet to your browser, open the web page you want to check and select the bookmarklet from your browser's bookmarks or favorites.
 
-Follow the instructions in the relevant Easy Check to interpret the results.
+Follow the guidance on what to look for in the relevant check to interpret the results.
 
 Any changes made by a bookmarklet are temporary and affect only the page as displayed in your browser. They do not change the website itself. Reloading the page removes these changes.
 
