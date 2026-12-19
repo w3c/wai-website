@@ -63,7 +63,7 @@ Each relevant check provides instructions for adding its bookmarklet to your bro
 
 ### Using a bookmarklet
 
-Once you have added a bookmarklet to your browser, open the web page you want to check and select the bookmarklet from your browser's bookmarks.
+Once you have added a bookmarklet to your browser, open the web page you want to check and select the bookmarklet from your browser's bookmarks or favorites.
 
 Follow the instructions in the relevant Easy Check to interpret the results.
 
