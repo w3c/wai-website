@@ -50,7 +50,7 @@ Many of the checks use "bookmarklets" to make it easier for the find accessibili
 
 A bookmarklet is a browser bookmark that contains a small script. Unlike a regular bookmark that takes you to a web page, the script in a bookmarklet performs an action on the page you are viewing.
 
-For example, an Easy Checks bookmarklet might reveal the heading structure of a web page, display the alternative text associated with images, or identify required form fields.
+For example, a bookmarklet might reveal the heading structure of a web page, display the alternative text associated with images, or identify required form fields.
 
 ### Trying out the tools
 
