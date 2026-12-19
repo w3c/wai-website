@@ -1,8 +1,8 @@
 ---
-title: "About easy checks"
+title: "About Easy Checks"
 permalink: /test-evaluate/easy-checks/about/
-ref: /test-evaluate/easy-checks/using/
-nav_title: "Using the Easy Checks Tools"
+ref: /test-evaluate/easy-checks/about/
+nav_title: "About Easy Checks"
 lang: en
 last_updated: 2026-12-17
 
@@ -13,7 +13,7 @@ github:
 
 navigation:
   previous: /test-evaluate/easy-checks/
-  next: /test-evaluate/easy-checks/list/
+  next: /test-evaluate/easy-checks/quick-reference/
 
 acknowledgements: /test-evaluate/easy-checks/acknowledgements/
 footer: >
@@ -41,11 +41,11 @@ There are many ways to check for web accessibility issues. These checks cover ju
 
 - use features already available in your web browser, such as zooming in on a page
 - manually check content, such as captions and transcripts
-- use a bookmarklets to show accessibility features and help you identify issues
+- use bookmarklets to show accessibility features and help you identify issues
 
 ## About bookmarklets 
 
-Many of the checks use "bookmarklets" to make it easier for the find accessibility issues.
+Many of the checks use "bookmarklets" to make it easier to find accessibility issues.
 
 A bookmarklet is a browser bookmark that contains a small script. Unlike a regular bookmark that takes you to a web page, the script in a bookmarklet performs an action on the page you are viewing.
 
