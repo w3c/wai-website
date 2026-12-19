@@ -1,7 +1,7 @@
 ---
 title: "Quick reference - Easy Checks"
-permalink: /test-evaluate/easy-checks/list/
-ref: /test-evaluate/easy-checks/list/
+permalink: /test-evaluate/easy-checks/quick-reference/
+ref: /test-evaluate/easy-checks/quick-reference/
 nav_title: "Quick reference"
 lang: en
 last_updated: 2026-12-17
@@ -12,7 +12,7 @@ github:
   label: wai-easy-checks
 
 navigation:
-  previous: /test-evaluate/easy-checks/using/
+  previous: /test-evaluate/easy-checks/about/
   next: /test-evaluate/easy-checks/image-alt/
 
 acknowledgements: /test-evaluate/easy-checks/acknowledgements/
