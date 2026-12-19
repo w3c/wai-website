@@ -24,18 +24,6 @@ footer: >
   </p>
 ---
 
-Use this page to:
-
-- add the Easy Checks bookmarklets to your browser from one place
-- refer to a summary of what to check when reviewing a website
-- print a copy of the checks
-
-Follow the links to the individual Easy Checks below for detailed instructions and guidance on interpreting the results.
-
-For more information about adding and using the bookmarklets, including security, privacy, and troubleshooting, see Using the Easy Checks tools[LINK].
-
-Some checks require visual inspection of the web page or its content. For information about which checks can be carried out without sight, see Checks that require sight[LINK].
-
 ## Image alternative text[LINK]
 
 Check that:
