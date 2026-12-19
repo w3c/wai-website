@@ -89,7 +89,7 @@ To check other pages you need to add the check link as a bookmark or favorite.
 #### Add using keyboard only
 {% include excol.html type="middle" %}
 1. Click <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
-2. Make sure your browser's bookmarks bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
+2. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
 3. Create a bookmark in your browser using Ctrl/CMD+D.
 4. Give the bookmark a name that identifies this Easy Check.
 5. Paste the copied code into the URL or Link field.
