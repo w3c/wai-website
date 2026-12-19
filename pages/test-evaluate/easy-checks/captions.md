@@ -36,7 +36,7 @@ footer: >
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What are Captions?
+## What are captions?
 
 ![Screenshot of video player with captions switched on](https://www.w3.org/WAI/content-images/media-guide/captions.png){:.normal .right}
 
@@ -46,22 +46,22 @@ Captions are a text version of the speech and other sounds needed to understand 
 
 Most are "closed captions" that can be hidden or shown by people watching the video. They can be "open captions" that are always displayed and cannot be turned off.
 
-## Why are Captions important?
+## Why are captions important?
 
-Captions provide a text version on the screen of the dialogue and other sounds for people who can’t hear, or have difficulty hearing, the audio in a video. 
+Captions provide a text version on the screen of the dialogue and other sounds for people who cannot hear or who have difficulty hearing the audio in a video. 
 
-Captions also assist some people with learning disabilities or with difficulty concentrating to follow the video.
+Captions also assist some people with learning disabilities or difficulty concentrating to follow the video.
 
-## Checking Captions
+## Checking captions
 
 ### Check captions are available
 
 * Play the video. If you see captions, they may be open captions.
-* Check for a closed caption button in the media player. This is often shown as "[CC]". If no captions are available, some players don't show the button.
+* Check for a closed caption button in the media player. This is often shown as "[CC]". If no captions are available, some players do not show the button.
 * Click the closed caption button to confirm captions are available in the language of the audio.
-* If only auto-generated captions, then sufficient captions are not provided.
+* If there are only auto-generated captions, then sufficient captions are not provided.
 
-Find out why [automatically-generated captions do not meet user needs or accessibility requirements](/WAI/media/av/captions/#automatic-captions-are-not-sufficient).
+Find out why [automatically generated captions do not meet user needs or accessibility requirements](/WAI/media/av/captions/#automatic-captions-are-not-sufficient).
 
 ### Check caption quality
 
