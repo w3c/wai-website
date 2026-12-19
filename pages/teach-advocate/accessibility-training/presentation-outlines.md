@@ -35,6 +35,16 @@ footer: >
 ---
 
 {::nomarkdown}
+{% include box.html type="start" title="Status of This Resource" class="simple" aria_label="Status of this resource" %}
+{:/}
+
+This content is mostly from 2013. It is still useful, but does not include newer [WAI resources](/resources/). For more recent training material, see [Curricula on Web Accessibility](/curricula/).
+
+{::nomarkdown}
+{% include box.html type="end" %}
+{:/}
+
+{::nomarkdown}
 {% include box.html type="start" title="Summary" class="" %}
 {:/}
 
