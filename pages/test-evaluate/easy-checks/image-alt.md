@@ -57,6 +57,8 @@ Example images:
 
 ![Golden Lab]({{ "/content-images/easy-checks/dog.jpg" | relative_url }}){:.normal} <img src="{{ "/content-images/easy-checks/dog.jpg" | relative_url }}" class="normal">
 
+To turn off image checks, close the ‘Find out more’ box using the ‘dismiss’ (X) link.
+
 ### Checking other pages
 
 To check other pages you need to add the ‘Check images’ link as a bookmark.
@@ -65,6 +67,7 @@ To check other pages you need to add the ‘Check images’ link as a bookmark.
 2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}">Check images</a>
 3. Visit the page you want to check
 4. Click on the ‘Check images’ link in your bookmarks
+5. To turn off image checks, close the ‘Find out more’ box using the ‘dismiss’ (X) link.
 
 {% include excol.html type="start" %}
 #### Add link using keyboard only
