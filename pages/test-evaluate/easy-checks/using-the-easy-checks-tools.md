@@ -43,7 +43,6 @@ There are many ways to check for web accessibility issues. These checks cover ju
 - manually check content, such as captions and transcripts
 - use a bookmarklets to show accessibility features and help you identify issues
 
-
 ## About bookmarklets 
 
 Many of the checks use "bookmarklets" to make it easier for the find accessibility issues.
@@ -59,7 +58,6 @@ To use a bookmarklet on other web pages, you first need to save it as a bookmark
 You only need to do this once for each bookmarklet. You can then use it whenever you want to carry out that check on a web page.
 
 Each relevant check provides instructions for adding its bookmarklet to your browser, including how to do this using a keyboard.
-
 
 ### Using a bookmarklet
 
@@ -88,116 +86,6 @@ The Easy Checks bookmarklets run locally in your browser. They do not send infor
 Because the Easy Checks bookmarklets do not need to access externally hosted code, they can also be used in environments where access to external resources is restricted, such as on internal websites behind a firewall.
 
 However, some browser or organizational security settings might prevent bookmarklets from running.
-
-## Limitations of Easy Checks
-
-### Interpreting the results
-
-The Easy Checks tools help you identify accessibility features and potential accessibility issues. However, you will often need to make a judgment about what the tool reveals.
-
-For example, a bookmarklet might display the alternative text associated with an image, but you will need to determine whether the text appropriately conveys the information or purpose of the image.
-
-### Checks that require sight
-
-Some Easy Checks can be carried out without sight, while others include steps that require visual inspection. People who are blind might need additional tools or assistance to complete these checks.
-
-The following table identifies which checks can be carried out without sight and which aspects require visual inspection when using the checking methods provided in Easy Checks.
-
-<table>
-  <caption>Table 1: Visual requirements of individual Easy Checks</caption>
-  <thead>
-    <tr>
-      <th scope="col">Easy Check</th>
-      <th scope="col">Can it be completed without sight?</th>
-      <th scope="col">What can be checked without sight</th>
-      <th scope="col">What requires sight</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row">Image Alternative Text</th>
-      <td>Partially</td>
-      <td>Whether alternative text is provided and what it says.</td>
-      <td>Whether the alternative text appropriately conveys the information or purpose of the image.</td>
-    </tr>
-    <tr>
-      <th scope="row">Page Title</th>
-      <td>Yes</td>
-      <td>Whether the page has a title and whether it accurately describes the page.</td>
-      <td>No visual inspection required.</td>
-    </tr>
-    <tr>
-      <th scope="row">Heading Structure</th>
-      <td>Partially</td>
-      <td>Heading levels, hierarchy, and wording.</td>
-      <td>Whether text that visually appears to be a heading is marked up as a heading.</td>
-    </tr>
-    <tr>
-      <th scope="row">Color Contrast</th>
-      <td>No</td>
-      <td>Requires sight throughout.</td>
-      <td>Whether there is sufficient contrast between text and its background.</td>
-    </tr>
-    <tr>
-      <th scope="row">Skip Link</th>
-      <td>Partially</td>
-      <td>Whether a skip link is provided and whether it works.</td>
-      <td>Whether the skip link is visible when it receives keyboard focus.</td>
-    </tr>
-    <tr>
-      <th scope="row">Visible Keyboard Focus</th>
-      <td>No</td>
-      <td>Requires sight throughout.</td>
-      <td>Whether the keyboard focus indicator is visible.</td>
-    </tr>
-    <tr>
-      <th scope="row">Language of Page</th>
-      <td>Yes</td>
-      <td>Whether the language identified for the page matches the language of its content.</td>
-      <td>No visual inspection required.</td>
-    </tr>
-    <tr>
-      <th scope="row">Zoom</th>
-      <td>No</td>
-      <td>Requires sight throughout.</td>
-      <td>Whether content remains visible, readable, and appropriately arranged when the page is enlarged.</td>
-    </tr>
-    <tr>
-      <th scope="row">Captions</th>
-      <td>Partially</td>
-      <td>Whether captions are available, provided the media player makes this information accessible.</td>
-      <td>Whether captions are accurate, synchronized with the audio, and visually readable.</td>
-    </tr>
-    <tr>
-      <th scope="row">Transcripts</th>
-      <td>Partially</td>
-      <td>Whether a transcript is provided and whether it accurately conveys the audio content.</td>
-      <td>Whether the transcript adequately describes relevant visual information.</td>
-    </tr>
-    <tr>
-      <th scope="row">Audio Description</th>
-      <td>Partially</td>
-      <td>Whether audio description is provided and what information it conveys.</td>
-      <td>Whether the audio description adequately conveys relevant visual information.</td>
-    </tr>
-    <tr>
-      <th scope="row">Form Field Labels</th>
-      <td>Partially</td>
-      <td>Whether form fields have accessible labels and whether those labels are meaningful.</td>
-      <td>Whether visible labels are provided and are consistent with the accessible labels.</td>
-    </tr>
-    <tr>
-      <th scope="row">Required Fields</th>
-      <td>Partially</td>
-      <td>Whether required fields are programmatically identified.</td>
-      <td>Whether required fields are clearly and consistently indicated visually.</td>
-    </tr>
-  </tbody>
-</table>
-
-## Scope of the checks
-
-Easy Checks provide an initial review of accessibility. They are not a substitute for a comprehensive accessibility evaluation.
 
 ## Troubleshooting
 
