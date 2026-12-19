@@ -86,7 +86,7 @@ To check other pages you need to add the check link as a bookmark or favorite.
 
 
 {% include excol.html type="start" %}
-### Add using keyboard only
+#### Add using keyboard only
 {% include excol.html type="middle" %}
 1. Click <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
 2. Make sure your browser's bookmarks bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
