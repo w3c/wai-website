@@ -71,7 +71,7 @@ Any changes made by a bookmarklet are temporary and affect only the page as disp
 
 ## Security, privacy, and use on restricted networks
 
-The Easy Checks bookmarklets are self-contained. All the code they need to work is included in the bookmarklet itself.
+These bookmarklets are all self-contained. All the code they need to work is included in the bookmarklet itself and no calls to any external code are made.
 
 ### Security
 
