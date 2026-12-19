@@ -1,5 +1,5 @@
 ---
-title: "Using the Easy Checks Tools"
+title: "About easy checks"
 permalink: /test-evaluate/easy-checks/using/
 ref: /test-evaluate/easy-checks/using/
 nav_title: "Using the Easy Checks Tools"
