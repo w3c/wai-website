@@ -58,7 +58,7 @@ To use a bookmarklet on other web pages, you first need to save it as a bookmark
 
 You only need to do this once for each bookmarklet. You can then use it whenever you want to carry out that check on a web page.
 
-Each relevant Easy Check provides instructions for adding its bookmarklet to your browser, including how to do this using a keyboard.
+Each relevant check provides instructions for adding its bookmarklet to your browser, including how to do this using a keyboard.
 
 All Easy Checks bookmarklets are also available from Easy Checks: Quick reference[LINK].
 
