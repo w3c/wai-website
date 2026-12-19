@@ -37,7 +37,7 @@ footer: >
 {% include_cached toc.html type="end" %}
 {:/}
 
-There are different ways to carry out the Easy Checks. Depending on the check, you might:
+There are many ways to check for web accessibility issues. These checks cover just a few accessibility issues and are designed to be quick and easy, rather than exhaustive. To carry out the check, you might:
 
 - use features already available in your web browser, such as zooming in on a page
 - use your keyboard to check how you navigate and interact with a web page
