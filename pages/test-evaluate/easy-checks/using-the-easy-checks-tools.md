@@ -40,7 +40,6 @@ footer: >
 There are many ways to check for web accessibility issues. These checks cover just a few accessibility issues and are designed to be quick and easy, rather than exhaustive. To carry out the check, you might:
 
 - use features already available in your web browser, such as zooming in on a page
-- use your keyboard to check how you navigate and interact with a web page
 - manually check content, such as captions and transcripts
 - use tools, like bookmarklets, provided by Easy Checks to reveal accessibility features and potential issues that might otherwise be difficult to identify
 
