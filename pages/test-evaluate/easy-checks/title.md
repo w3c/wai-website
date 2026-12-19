@@ -96,7 +96,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 6. Save the bookmark.
 {% include excol.html type="end" %}
 
-## Use this tool to check page titles
 
 After you have added this tool to your bookmarks:
 
