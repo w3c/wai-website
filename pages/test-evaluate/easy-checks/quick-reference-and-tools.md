@@ -2,7 +2,7 @@
 title: "Quick reference - Easy Checks"
 permalink: /test-evaluate/easy-checks/list/
 ref: /test-evaluate/easy-checks/list/
-nav_title: "Quick reference and tools"
+nav_title: "Quick reference"
 lang: en
 last_updated: 2026-12-17
 
