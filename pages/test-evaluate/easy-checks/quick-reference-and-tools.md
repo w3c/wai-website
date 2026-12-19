@@ -24,20 +24,6 @@ footer: >
   </p>
 ---
 
-{::options toc_levels="2" /}
-
-{::nomarkdown}
-{% include_cached toc.html type="start" title="Page Contents" class="full" %}
-{:/}
-
--   TOC is created automatically.
-{:toc}
-
-{::nomarkdown}
-{% include_cached toc.html type="end" %}
-{:/}
-
-
 Use this page to:
 
 - add the Easy Checks bookmarklets to your browser from one place
