@@ -34,6 +34,16 @@ footer: >
   <p>Developed by the Education and Outreach Working Group (<a href="https://www.w3.org/WAI/EO/">EOWG</a>), with the <a href="https://www.w3.org/WAI/EO/2008/wai-age-tf.html">WAI-AGE Task Force</a>. Developed as part of the <a href="https://www.w3.org/WAI/WAI-AGE/">WAI-AGE Project</a> funded by the European Commission under the 6th Framework.</p>
 ---
 
+{::nomarkdown}
+{% include box.html type="start" title="Status of This Resource" class="simple" aria_label="Status of this resource" %}
+{:/}
+
+This content is mostly from 2013. It is still useful, but does not include newer [WAI resources](/resources/). For more recent training material, see [Curricula on Web Accessibility](/curricula/).
+
+{::nomarkdown}
+{% include box.html type="end" %}
+{:/}
+
 WAI offers materials for speakers, lecturers, educators, and other presenters to help their participants understand more about web accessibility. The materials provide a range of information from introductory slides for those new to accessibility, to statistics and demos for experienced trainers. This set of resources includes:
 
 - [**Accessibility Topics**](/teach-advocate/accessibility-training/topics/) - descriptions and resources for topics that can be covered in presentations and training, including:
