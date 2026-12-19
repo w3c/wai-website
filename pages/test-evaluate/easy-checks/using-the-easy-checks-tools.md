@@ -52,10 +52,6 @@ A bookmarklet is a browser bookmark that contains a small script. Unlike a regul
 
 For example, a bookmarklet might reveal the heading structure of a web page, display the alternative text associated with images, or identify required form fields.
 
-### Trying out the tools
-
-You can try out the bookmarklets on the Easy Checks pages before using them on other websites. This helps you understand how the tools work and what to look for when carrying out a check.
-
 ### Adding a bookmarklet to your browser
 
 To use a bookmarklet on other web pages, you first need to save it as a bookmark in your browser.
