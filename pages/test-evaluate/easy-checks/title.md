@@ -97,8 +97,8 @@ To check other pages you need to add the check link as a bookmark or favorite.
 
 ### What to look for
 
-* Check that the title adequately and briefly describes the content of the page.
-* Check that the title is different from other pages on the website.
+* Check that there is a title that adequately and briefly describes the content of the page.
+* Check that the title on the page you are are checking is different from other pages on the website.
 
 ### Tips
 
