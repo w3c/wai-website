@@ -83,7 +83,7 @@ These bookmarklets run locally in your browser. They do not send information abo
 
 ### Use on restricted networks
 
-Because the Easy Checks bookmarklets do not need to access externally hosted code, they can also be used in environments where access to external resources is restricted, such as on internal websites behind a firewall.
+Because these bookmarklets do not need to access externally hosted code, they can also be used in environments where access to external resources is restricted, such as on internal websites behind a firewall.
 
 However, some browser or organizational security settings might prevent bookmarklets from running.
 
