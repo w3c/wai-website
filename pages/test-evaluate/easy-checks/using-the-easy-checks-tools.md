@@ -79,7 +79,7 @@ These bookmarklets do not use externally hosted code, avoiding this security ris
 
 ### Privacy
 
-The Easy Checks bookmarklets run locally in your browser. They do not send information about the web page you are checking to W3C or any other external service.
+These bookmarklets run locally in your browser. They do not send information about the web page you are checking to W3C or any other external service.
 
 ### Use on restricted networks
 
