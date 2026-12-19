@@ -24,6 +24,19 @@ footer: >
   </p>
 ---
 
+{::options toc_levels="2" /}
+
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
+-   TOC is created automatically.
+{:toc}
+
+{::nomarkdown}
+{% include_cached toc.html type="end" %}
+{:/}
+
 ## What are Transcripts?
 
 **Basic transcripts** are a text version of the speech and non-speech audio information needed to understand the multimedia content. They are similar to captions, but in a format that can be easily opened and read.
