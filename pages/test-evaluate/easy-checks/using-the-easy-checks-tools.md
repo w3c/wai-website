@@ -213,3 +213,4 @@ If a bookmarklet does not work as expected:
 - check that you have followed the instructions for adding the bookmarklet to your browser
 - check that JavaScript is enabled in your browser
 - check whether your browser or organization's security settings prevent bookmarklets from running
+- raise an issue
