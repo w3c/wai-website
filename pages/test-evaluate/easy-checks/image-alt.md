@@ -40,11 +40,11 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What is Image Alternative Text?
+## What is image alternative text?
 
 Image alternative text (“alt text”) is a short description that conveys the purpose of an image.
 
-## Why is Image Alternative Text important?
+## Why is image alternative text important?
 
 Alternative text for images provides information about the image for people who can’t see it or may have difficulty understanding it. These include:
 
@@ -52,7 +52,7 @@ Alternative text for images provides information about the image for people who 
 * People with low vision that magnify the screen and also use text-to-speech
 * Some people with with learning or reading disabilities who have information read aloud
 
-## Checking Image Alternative Text
+## Checking image alternative text
 
 ### Checking this page
 

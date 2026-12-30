@@ -39,13 +39,13 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What is Keyboard Focus?
+## What is keyboard focus?
 
 ![Example of navigation field showing visible keyboard focus]({{ "/content-images/easy-checks/example-keyboard-focus.png" | relative_url }}){:.normal .right}
 
 Visible keyboard focus indicates which interactive element - link, button, form field - you might have moved to using the tab key.
 
-## Why is Keyboard Focus important?
+## Why is keyboard focus important?
 
 People navigating by keyboard or voice need an indication about which element they’ve moved to.
 
@@ -57,7 +57,7 @@ Many sighted users with physical disabilities will use the keyboard to navigate 
 
 People who are blind also navigate the web with the keyboard, but will use non-visual cues to determine where they are.
 
-## Checking Keyboard Focus
+## Checking keyboard focus
 
 ### Checking this page
 

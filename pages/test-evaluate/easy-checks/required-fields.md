@@ -39,7 +39,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What is a Required Field?
+## What is a required field?
 
 ![Example of field with asterisk to mark required status]({{ "/content-images/easy-checks/example-required-asterisk.png" | relative_url }}){:.normal .right}
 
@@ -53,11 +53,11 @@ Some forms don't mark required fields but state that all fields are required unl
 
 A required field should also be flagged as required in the HTML code. This needs to include some visible indicator as well. If it doesn't then everyone is likely to receive an error message that the required fields haven't been completed.
 
-## Why are Required Fields important?
+## Why are required fields important?
 
 Indicating required fields visually is important for everyone to know what parts of a form they are required to complete.
 
-## Checking for Required Fields
+## Checking for required fields
 
 ### Checking this page
 

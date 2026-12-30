@@ -39,7 +39,7 @@ bookmarklet: javascript:void%20function(){function%20a(){o.style.height=%220px%2
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What are Headings?
+## What are headings?
 
 Headings communicate the organization of the content on the page. They are like a table of contents. They should be nested by their rank or level. This helps provide a summary of the structure and content of a page. For example:
 
@@ -60,7 +60,7 @@ Headings can have 1 of 6 levels assigned and should be nested by that level and 
   
 Headings should be succinct and describe the section or text of the page that follows.
 
-## Why are Headings important?
+## Why are headings important?
 
 ![Screenshot of screen reader generated list of headings]({{ "/content-images/easy-checks/example-headings.png" | relative_url }}){:.normal .right}
 
@@ -71,7 +71,7 @@ Headings act as page navigation for many people. For example:
 * Headings also help people with cognitive and learning or reading disabilities by helping them understand and focus on the topics within a page.
 
 
-## Checking Headings
+## Checking headings
 
 ### Checking this page
 

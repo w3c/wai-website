@@ -39,19 +39,19 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What are Form Field Labels?
+## What are form field labels?
 
 Form field labels are the text beside or above form fields. They should tell us what information to enter or what checkbox or radio button to select. 
 
 ![Example of labeled login fields]({{ "/content-images/easy-checks/example-form-field-names.png" | relative_url }}){:.medium}
 
-## Why are Form Field Labels important?
+## Why are form field labels important?
 
 Form field labels that are coded correctly are important for people listening to the page being read out by a screen reader in order to know how to complete a form.
 
 People with low dexterity using a mouse need the visual label to be associated with the form field in the code to create a larger clickable area, especially for radio buttons and checkboxes.
 
-## Checking Form Field Labels
+## Checking form field labels
 
 ### Checking this page
 

@@ -39,28 +39,29 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What is Color Contrast?
-
+## What is color contrast?
 
 Color contrast refers to the contrast between:
 * text and the background color
 * interactive elements such as [focus indicators](/test-evaluate/easy-checks/keyboard-focus/) and their background
 * elements in a graph, chart or map that need to be understood
 
-The following images show an example of the same part of a webpage. The first example has poor contrast and the second one has good contrast.
+The following images show an example of the same part of a web page. The first example has poor contrast and the second one has good contrast.
 
 ![Example of webpage with poor contrast]({{ "/content-images/easy-checks/example-contrast-poor.png" | relative_url }}){:.normal}
 ![Example of webpage with good contrast]({{ "/content-images/easy-checks/example-contrast-good.png" | relative_url }}){:.normal}
 
 Technically, color contrast is the relative luminance of two or more colors to each other, particularly between text and its background. The tools we can use to measure this take care of the math and make checking that we have enough contrast easy. 
 
-## Why is Color Contrast important?
+## Why is color contrast important?
 
-Good contrast is important for many people with low vision who have reduced contrast acuity. People with color deficient vision (‘color blindness’) often need good contrast too.
+Good color contrast is important for many people with low vision who have reduced contrast acuity. People with color deficient vision (‘color blindness’) often need good contrast, too.
 
-## Checking Color Contrast
+## Checking color contrast
 
-### Quick check
+This check turns a web page to grayscale, which can help to identify potential color contrast issues.
+
+### Practise checking color contrast
 
 Determine contrast issues by viewing the page in grayscale.
 
@@ -72,30 +73,42 @@ Click on the button below:
 </p>
 {:/}
 
-This gives a rough check as to whether the text on the page is easily read or needs increased  contrast.
+Check whether the text on the page is easily read or needs increased contrast.
 
-To return to full color, close the dialog that appears.
+To return to full color, close the pop-up or refresh the web page.
 
 ### Checking other pages
 
-To check other pages you need to add the check link as a bookmark.
+To check other pages, you need to add the check link as a bookmark.
 
-1. Make sure your browser bookmarks bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-2. Drag this link to your browser bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the 'Add using keyboard only' instructions.'); return false;">Convert to grayscale</a>
-3. Visit the page you want to check
-4. Click on the 'Convert to grayscale' link in your bookmarks
-5. To return to full color, close the dialog that appears 
+1. Make sure your browser bookmarks bar is open. Ctrl/CMD+Shift+B will usually toggle the bar.
+2. Drag this link to your browser bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the 'Add using keyboard only' instructions.'); return false;">Convert to grayscale</a>.
+3. Visit the page you want to check.
+4. Click on the 'Convert to grayscale' link in your bookmarks.
+5. To return to full color, close the pop-up or refresh the web page. 
 
 {% include excol.html type="start" %}
 #### Add link using keyboard only
 {% include excol.html type="middle" %}
-1. <button onclick="copyBookmarklet()">Copy script to clipboard</button>
-2. Make sure your browser bookmarks/favorites bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-3. Create a bookmark to this page using Ctrl/CMD+D
-4. Edit your bookmarks - this varies depending on browser and operating system. There is usually a menu option to manage your bookmarks
-5. Edit the newly added bookmark to this page
-6. Paste the script copied into the URL or Link field
+1. Click <button onclick="copyBookmarklet()">Copy script to clipboard</button>.
+2. Make sure your browser bookmarks/favorites bar is open. Ctrl/CMD+Shift+B will usually toggle the bar.
+3. Create a bookmark to this page using Ctrl/CMD+D.
+4. Edit your bookmarks - this varies depending on browser and operating system. There is usually a menu option to manage your bookmarks.
+5. Edit the newly added bookmark to this page.
+6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
+
+### What to look for
+
+When viewing the page in grayscale, check whether:
+- text is easy to read against its background, including text on images and buttons
+- interactive elements, such as form fields and buttons, are easy to identify
+- keyboard focus indicators are clearly visible
+- important information in images, graphs, charts, and maps is easy to distinguish
+
+If anything is difficult to see or read, there might be a color contrast issue.
+
+Viewing a page in grayscale can help identify potential contrast issues, but it does not tell you whether the colors meet accessibility requirements. To determine this, you need to measure the color contrast.
 
 ### Accurate check
 
@@ -107,7 +120,7 @@ Some tools allow you to sample the colors directly. For example, by using an eye
 
 ## Learn more
 
-* Story: [How a user with “color blindness” experiences the Web](https://www.w3.org/WAI/people-use-web/user-stories/archived/#shopper)
+* Story: [How a user with “color blindness” experiences the web](https://www.w3.org/WAI/people-use-web/user-stories/archived/#shopper)
 * Tip: [Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
 * [Understanding 1.4.3: Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum)
 * [Understanding 1.4.6: Contrast (Enhanced)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced)

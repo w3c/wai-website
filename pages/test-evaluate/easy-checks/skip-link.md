@@ -39,7 +39,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What is a Skip Link? 
+## What is a skip link? 
 
 ![Screenshot of a skip link]({{ "/content-images/easy-checks/example-skip-link.png" | relative_url }}){:.normal .right}
 
@@ -47,7 +47,7 @@ Skip links can help users quickly move past blocks of content they do not want t
 
 Ideally the skip navigation link should be visible as the first link on the page. However, some designers like to hide it from view until it receives keyboard focus. This is acceptable as long as it becomes highly visible on focus.
 
-## Why are Skip Links important?
+## Why are skip links important?
 
 A skip link at the start of a page enables people navigating by keyboard to move quickly to the start of the main content on the page, bypassing the top navigation options and menu. This includes:
 

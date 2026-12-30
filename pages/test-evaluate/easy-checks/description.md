@@ -37,7 +37,7 @@ footer: >
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What is Audio Description?
+## What is audio description?
 
 Description of visual information is called _audio description_, _video description_, or _described video_ in different countries.
 
@@ -55,11 +55,11 @@ For example,
 
 These videos are also available from the W3C website: <a href="https://www.w3.org/2020/10/TPAC/w3cx-challenging-assumptions.html#talk" >training video (web page)</a>, <a href="http://media.w3.org/wai/perspective-videos/text-to-speech-ad.mp4">story video (MP4 file size 28MB)</a>.
 
-## Why is Audio Description important?
+## Why is audio description important?
 
 Audio description is important for people who cannot see the video adequately including people who are blind and some people with low vision.
 
-## Checking Audio Description
+## Checking audio description
 
 1. Check if description is needed. Are there visual elements that are important to understand the video?
 2. If it is needed, check if description is provided.

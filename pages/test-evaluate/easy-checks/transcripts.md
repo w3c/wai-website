@@ -37,7 +37,7 @@ footer: >
 {% include_cached toc.html type="end" %}
 {:/}
 
-## What are Transcripts?
+## What are transcripts?
 
 **Basic transcripts** are a text version of the speech and non-speech audio information needed to understand the multimedia content. They are similar to captions, but in a format that can be easily opened and read.
 
@@ -95,11 +95,11 @@ Example part of descriptive transcript
 {% include box.html type="end" %}
 {:/}
 
-## Why are Transcripts important?
+## Why are transcripts important?
 
 Transcripts are important for people who are deafblind to understand a video. Screen reader users may also prefer the transcript over listening to the audio of the video.
 
-## Checking Transcripts
+## Checking transcripts
 
 * Check for a transcript with the media or a link to a transcript.
 * Transcripts should be easy to find near the audio or video.

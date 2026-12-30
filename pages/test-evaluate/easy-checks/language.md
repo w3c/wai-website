@@ -39,7 +39,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 {% include_cached toc.html type="end" %}
 {:/}
 
-## How is Language identified?
+## How is language identified?
 
 Web pages should identify the primary language of the page.
 
@@ -47,11 +47,11 @@ The following images show an examples of webpages in English, Japanese and Germa
 
 ![Example of Japanese webpage with JP declared]({{ "/content-images/easy-checks/example-language-jp.png" | relative_url }}){:.medium} ![Example of German webpage with DE declared]({{ "/content-images/easy-checks/example-language-de.png" | relative_url }}){:.medium}
 
-## Why is Language being identified important?
+## Why is language being identified important?
 
 The language of a page needs to be declared so that screen readers and other technologies that convert text into synthetic speech know how to correctly pronounce text.
 
-## Checking Language
+## Checking language
 
 This is just for practice. Also, you can see what the check will look like on an accessible page.
 
