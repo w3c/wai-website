@@ -43,7 +43,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 
 Web pages should identify the primary language of the page.
 
-The following images show an examples of webpages in English, Japanese and German.
+The following images show an examples of web pages in English, Japanese and German.
 
 ![Example of Japanese webpage with JP declared]({{ "/content-images/easy-checks/example-language-jp.png" | relative_url }}){:.medium} ![Example of German webpage with DE declared]({{ "/content-images/easy-checks/example-language-de.png" | relative_url }}){:.medium}
 
@@ -91,10 +91,10 @@ To check other pages you need to add the check link as a bookmark.
 
 ### What to look for
 
-* Check that the primary language is identified correctly
-* If there is no page language set, it will display: "Page language is not specified"
+* Check that the primary language is identified correctly.
+* If there is no page language set, it will display: "Page language is not specified".
 
-Note that this check does not identify language changes within a page.
+**Note:** This check does not identify language changes within a page.
 
 ## Learn more
 

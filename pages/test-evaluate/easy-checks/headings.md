@@ -68,7 +68,7 @@ Headings act as page navigation for many people. For example:
 
 * Screen reader users can jump from heading to heading with a single keystroke. They can also access the heading structure and text in a dialogue box for an overview of the page.
 * People with low vision often rely on larger visual headings to understand the topics and subtopics on a web page before zooming in to read the smaller paragraph text.
-* Headings also help people with cognitive and learning or reading disabilities by helping them understand and focus on the topics within a page.
+* People with cognitive and learning or reading disabilities use headings to help them understand and focus on the topics within a page.
 
 
 ## Checking headings
@@ -112,7 +112,7 @@ To check other pages you need to add the check link as a bookmark.
 ### What to look for
 
 * Does the page have any headings?
-* Did the the list start with an H1?
+* Did the list start with an H1?
 * Are any heading levels skipped?
 * Are any headings levels blank with no text?
 * Does any text look like a heading but not showing up as one?

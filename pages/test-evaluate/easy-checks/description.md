@@ -39,7 +39,7 @@ footer: >
 
 ## What is audio description?
 
-Description of visual information is called _audio description_, _video description_, or _described video_ in different countries.
+Description of visual information is called "audio description", "video description", or "described video" in different countries.
 
 Audio description explains the visual information needed to understand video content. For example, “Pat opens a small box, looks at a diamond engagement ring, and cries”.
 
@@ -74,10 +74,10 @@ This check will help you identify whether an audio description is needed and, if
 
 Generally, all text in the video should be included in the main audio or a separate description. For example
 
-* title text at the beginning of the video,
-* links and e-mail addresses shown at the end,
-* speakers’ names in text, and
-* text in a presentation.
+* title text at the beginning of the video
+* links and e-mail addresses shown at the end
+* speakers’ names in text
+* text in a presentation
 
 The exact text does not have to be included. However, all of the information in the text needs to be available.
 

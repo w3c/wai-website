@@ -62,7 +62,7 @@ Example part of transcript of a podcast interview with two speakers
 {% include box.html type="end" %}
 {:/}
 
-Example part of descriptive transcript
+Example of part of a descriptive transcript
 
 {::nomarkdown}
 {% include box.html type="start" class="simple" %}

@@ -46,11 +46,11 @@ Image alternative text (“alt text”) is a short description that conveys the 
 
 ## Why is image alternative text important?
 
-Alternative text for images provides information about the image for people who can’t see it or may have difficulty understanding it. These include:
+Alternative text for images provides information about the image for people who cannot see it or who may have difficulty understanding it. These include:
 
-* People who are blind and use a screen reader to access the information on a page
-* People with low vision that magnify the screen and also use text-to-speech
-* Some people with with learning or reading disabilities who have information read aloud
+* people who are blind and use a screen reader to access the information on a page
+* people with low vision who magnify the screen and also use text-to-speech
+* some people with learning or reading disabilities who have information read aloud
 
 ## Checking image alternative text
 

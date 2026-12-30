@@ -43,7 +43,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 
 ![Example of navigation field showing visible keyboard focus]({{ "/content-images/easy-checks/example-keyboard-focus.png" | relative_url }}){:.normal .right}
 
-Visible keyboard focus indicates which interactive element - link, button, form field - you might have moved to using the tab key.
+Visible keyboard focus indicates which interactive element &mdash; link, button, form field &mdash; you might have moved to using the tab key.
 
 ## Why is keyboard focus important?
 

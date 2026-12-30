@@ -41,7 +41,7 @@ bookmarklet: javascript:void%20function(){document.querySelectorAll(%22%23wai-st
 
 ## What are form field labels?
 
-Form field labels are the text beside or above form fields. They should tell us what information to enter or what checkbox or radio button to select. 
+Form field labels are the text beside or above form fields. They should tell us what information to enter or which checkbox or radio button to select. 
 
 ![Example of labeled login fields]({{ "/content-images/easy-checks/example-form-field-names.png" | relative_url }}){:.medium}
 
@@ -103,15 +103,15 @@ To check other pages you need to add the check link as a bookmark.
 
 ### What to look for
 
-There are many ways to provide a label. To support assistive technology users, including mouse users, form elements must have a programatically associated label. When using the 'Check field labels' link, this is shown by the form element being marked as 'Labelled' and the form label being marked with 'Label for field with ID=...'. For example,
+There are many ways to provide a label. To support assistive technology users, including mouse users, form elements must have a programmatically associated label. When using the 'Check field labels' link, this is shown by the form element being marked as 'Labelled' and the form label being marked with 'Label for field with ID=...'. For example:
 
 ![Example of form field with correctly associated label]({{ "/content-images/easy-checks/example-correct-label.png" | relative_url }})
 
 Other checks to make include:
 
-* Click on a label. If the form field is correctly coded then it should receive keyboard focus
-* After using the 'Check field labels' link, check that there are no fields marked with '✗ Missing label'
-* Check for labels marked with '! Labelled (using ARIA)'. This isn't a failure but it isn't as helpful as using a proper label
+* Click on a label. If the form field is correctly coded then it should receive keyboard focus.
+* After using the 'Check field labels' link, check that there are no fields marked with '✗ Missing label'.
+* Check for labels marked with '! Labelled (using ARIA)'. This isn't a failure but it isn't as helpful as using a proper label.
 
 ## Learn more
 
