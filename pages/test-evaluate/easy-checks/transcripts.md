@@ -101,11 +101,17 @@ Transcripts are important for people who are deafblind to understand a video. Sc
 
 ## Checking transcripts
 
+This check will help you identify whether transcripts are provided for audio and video content, are easy to find, and accurately convey the information needed to understand the content. 
+
+### What to look for
+
+#### Check a transcript is available
+
 * Check for a transcript with the media or a link to a transcript.
 * Transcripts should be easy to find near the audio or video.
 * If the video has important visual content, check that it is described in the transcript.
 
-### Check transcript quality
+#### Check transcript quality
 
 * Is all the speech accurately reflected in the transcript?
 * Are all the speakers identified?

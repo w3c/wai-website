@@ -59,11 +59,11 @@ Good color contrast is important for many people with low vision who have reduce
 
 ## Checking color contrast
 
-This check turns a web page to grayscale, which can help to identify potential color contrast issues.
+This check will help you identify potential color contrast issues by viewing a webpage in grayscale.
 
-### Practise checking color contrast
+### Practice checking color contrast
 
-Determine contrast issues by viewing the page in grayscale.
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -77,7 +77,7 @@ Check whether the text on the page is easily read or needs increased contrast.
 
 To return to full color, close the pop-up or refresh the web page.
 
-### Checking other pages
+### Practice checking color contrast
 
 To check other pages, you need to add the check link as a bookmark.
 
@@ -88,6 +88,7 @@ To check other pages, you need to add the check link as a bookmark.
 5. To return to full color, close the pop-up or refresh the web page. 
 
 {% include excol.html type="start" %}
+
 #### Add link using keyboard only
 {% include excol.html type="middle" %}
 1. Click <button onclick="copyBookmarklet()">Copy script to clipboard</button>.

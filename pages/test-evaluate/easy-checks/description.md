@@ -61,6 +61,10 @@ Audio description is important for people who cannot see the video adequately in
 
 ## Checking audio description
 
+This check will help you identify whether an audio description is needed and, if so, whether all the visual information needed to understand video content is described.
+
+### What to look for
+
 1. Check if description is needed. Are there visual elements that are important to understand the video?
 2. If it is needed, check if description is provided.
 * Is the important visual information included with the main audio? Does the speaker explain the visual information?

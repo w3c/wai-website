@@ -51,9 +51,13 @@ The following images show an examples of webpages in English, Japanese and Germa
 
 The language of a page needs to be declared so that screen readers and other technologies that convert text into synthetic speech know how to correctly pronounce text.
 
-## Checking language
+## Checking language of page
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+This check will help you identify whether the primary language of a web page is specified in the code and whether it matches the language of the page content.
+
+### Practice checking language of page
+
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -62,6 +66,8 @@ Click on the button below:
   <a class="button active" href="{{ page.bookmarklet }}">Check language on this page</a>
 </p>
 {:/}
+
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ### Checking other pages
 

@@ -57,11 +57,13 @@ A skip link at the start of a page enables people navigating by keyboard to move
 * people using mouth sticks or head pointers
 * people using switch devices
 
-## Checking for a Skip Link
+## Checking for a skip link
 
-### Checking this page
+This check will help you identify whether a web page has a skip link that allows keyboard users to bypass repeated content and move directly to the main content.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking for a skip link
+
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -70,6 +72,8 @@ Click on the button below:
   <a class="button active" href="{{ page.bookmarklet }}">Check skip link on this page</a>
 </p>
 {:/}
+
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ### Checking other pages
 

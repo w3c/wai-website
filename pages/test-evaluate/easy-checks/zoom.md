@@ -52,9 +52,11 @@ Some people just need to enlarge the text a little if they forgot their reading 
 
 ## Checking Zoom
 
-### Checking this page
+This check will help you identify whether the content of a web page remains readable and usable when zoomed to 200%.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking Zoom
+
+To see how the check works, try it on this page.
 
 * Don't use a big wide browser window. Resize your browser so that it is quite narrow
 * Press 'Ctrl'/'Cmd' with '+' to enlarge the text to 200%. Doing it five times should bring you to 200%

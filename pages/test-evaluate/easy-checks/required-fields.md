@@ -59,9 +59,11 @@ Indicating required fields visually is important for everyone to know what parts
 
 ## Checking for required fields
 
-### Checking this page
+This check will help you identify whether required form fields are clearly indicated visually and whether they are identified as required in the code.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking required fields
+
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -87,6 +89,8 @@ Example form fields:
     <input id="not-required">
   </p>
 </form>
+
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ### Checking other pages
 

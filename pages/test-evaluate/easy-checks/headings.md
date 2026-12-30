@@ -73,9 +73,11 @@ Headings act as page navigation for many people. For example:
 
 ## Checking headings
 
-### Checking this page
+This check will help you review the headings on a web page, including whether they are coded correctly, describe the content that follows, and reflect the structure of the page.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking headings
+
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -84,6 +86,8 @@ Click on the button below:
   <a class="button active" href="{{ page.bookmarklet }}">Check headings on this page</a>
 </p>
 {:/}
+
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ### Checking other pages
 

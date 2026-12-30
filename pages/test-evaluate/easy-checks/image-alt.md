@@ -54,9 +54,11 @@ Alternative text for images provides information about the image for people who 
 
 ## Checking image alternative text
 
-### Checking this page
+This check will help you identify images with missing alternative text and review whether the alternative text is appropriate for the purpose of each image.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking image alternative text
+
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -69,6 +71,8 @@ Click on the button below:
 Example images:
 
 ![Golden Lab]({{ "/content-images/easy-checks/dog.jpg" | relative_url }}){:.normal} <img src="{{ "/content-images/easy-checks/dog.jpg" | relative_url }}" class="normal">
+
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ### Checking other pages
 

@@ -59,9 +59,11 @@ People who are blind also navigate the web with the keyboard, but will use non-v
 
 ## Checking keyboard focus
 
-### Checking this page
+This check will help you identify whether interactive elements have a clear visual indication when they receive keyboard focus. It may also reveal interactive elements that are otherwise not visible on the page.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking for visible keyboard focus
+
+To see how the check works, try it on this page.
 
 Click on the button below:
 
@@ -70,6 +72,8 @@ Click on the button below:
   <a class="button active" href="{{ page.bookmarklet }}">Check keyboard focus on this page</a>
 </p>
 {:/}
+
+To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 ### Checking other pages
 

@@ -54,7 +54,11 @@ Captions also assist some people with learning disabilities or difficulty concen
 
 ## Checking captions
 
-### Check captions are available
+This check will help you identify whether captions are provided, and whether they accurately convey the speech and non-speech audio information needed to understand the video content.
+
+### What to look for
+
+#### Check captions are available
 
 * Play the video. If you see captions, they may be open captions.
 * Check for a closed caption button in the media player. This is often shown as "[CC]". If no captions are available, some players do not show the button.
@@ -63,7 +67,7 @@ Captions also assist some people with learning disabilities or difficulty concen
 
 Find out why [automatically generated captions do not meet user needs or accessibility requirements](/WAI/media/av/captions/#automatic-captions-are-not-sufficient).
 
-### Check caption quality
+#### Check caption quality
 
 *  Check if the captions have appropriate punctuation and capitalization.
 *  Check if the captions are in sync with the spoken content.
