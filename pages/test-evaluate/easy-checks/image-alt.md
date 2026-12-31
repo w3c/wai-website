@@ -76,22 +76,22 @@ To remove the changes made when running the check, close the pop-up or refresh t
 
 ### Checking other pages
 
-To check other pages you need to add the ‘Check images’ link as a bookmark.
+To check other pages you need to add the ‘Check images’ link as a bookmark or favorite.
 
-1. Make sure your browser bookmarks bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-2. Drag this link to your browser bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check images</a>
-3. Visit the page you want to check
-4. Click on the ‘Check images’ link in your bookmarks
+1. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
+2. Drag this link to your browser's bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the 'Add link using keyboard only' instructions below.'); return false;">Check images</a>.
+3. Visit the page you want to check.
+4. Click on the ‘Check images’ link in your bookmarks.
 
 {% include excol.html type="start" %}
 #### Add link using keyboard only
 {% include excol.html type="middle" %}
-1. <button onclick="copyBookmarklet()">Copy script to clipboard</button>
-2. Make sure your browser bookmarks/favorites bar is open. Ctrl/CMD+Shift+B will usually toggle the bar
-3. Create a bookmark to this page using Ctrl/CMD+D
-4. Edit your bookmarks - this varies depending on browser and operating system. There is usually a menu option to manage your bookmarks
-5. Edit the newly added bookmark to this page
-6. Paste the script copied into the URL or Link field
+1. <button onclick="copyBookmarklet()">Copy script to clipboard</button>.
+2. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
+3. Create a bookmark to this page using Ctrl/CMD+D.
+4. Edit your bookmarks &mdash; this varies depending on the browser and operating system. There is usually a menu option to manage your bookmarks.
+5. Edit the newly added bookmark to this page.
+6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
 
 ### What to look for
