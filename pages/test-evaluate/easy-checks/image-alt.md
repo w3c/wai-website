@@ -74,6 +74,19 @@ Example images:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
+### What to look for
+
+* Images with information relevant to the page’s content should have alternative text that describes that important information. Images with missing alternative text will be marked with:
+  
+  ![❌ Image missing alt text]({{ "/content-images/easy-checks/example-missing-alt.png" | relative_url }}){:.normal} 
+* Images with text should have the text in the alternative text
+* Images that are decorative should be noted as having an empty alt text attribute. This will be marked with:
+  
+  ![✓ Alt text="". Suitable?]({{ "/content-images/easy-checks/example-decorative-image.png" | relative_url }}){:.normal}
+* Images that are functional, like a link or a button, should have alternative text that describes the destination page or the function of the button
+* Complex images like graphs and charts should have short alternative text that describes the type of image and a short summary of the key point
+  * Complex images should have the detail described elsewhere on the page or on a separate page with a link
+
 ### Checking other pages
 
 To check other pages you need to add the ‘Check images’ link as a bookmark or favorite.
@@ -94,19 +107,6 @@ To check other pages you need to add the ‘Check images’ link as a bookmark o
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-* Images with information relevant to the page’s content should have alternative text that describes that important information. Images with missing alternative text will be marked with:
-  
-  ![❌ Image missing alt text]({{ "/content-images/easy-checks/example-missing-alt.png" | relative_url }}){:.normal} 
-* Images with text should have the text in the alternative text
-* Images that are decorative should be noted as having an empty alt text attribute. This will be marked with:
-  
-  ![✓ Alt text="". Suitable?]({{ "/content-images/easy-checks/example-decorative-image.png" | relative_url }}){:.normal}
-* Images that are functional, like a link or a button, should have alternative text that describes the destination page or the function of the button
-* Complex images like graphs and charts should have short alternative text that describes the type of image and a short summary of the key point
-  * Complex images should have the detail described elsewhere on the page or on a separate page with a link
 
 ## Learn more
 

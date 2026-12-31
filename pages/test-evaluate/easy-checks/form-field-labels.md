@@ -80,7 +80,19 @@ Example form fields:
   </fieldset>
   </form>
 
-To remove the changes made when running the check, close the pop-up or refresh the web page.  
+To remove the changes made when running the check, close the pop-up or refresh the web page.
+
+### What to look for
+
+There are many ways to provide a label. To support assistive technology users, including mouse users, form elements must have a programmatically associated label. When using the 'Check field labels' link, this is shown by the form element being marked as 'Labelled' and the form label being marked with 'Label for field with ID=...'. For example:
+
+![Example of form field with correctly associated label]({{ "/content-images/easy-checks/example-correct-label.png" | relative_url }})
+
+Other checks to make include:
+
+* Click on a label. If the form field is correctly coded then it should receive keyboard focus.
+* After using the 'Check field labels' link, check that there are no fields marked with '✗ Missing label'.
+* Check for labels marked with '! Labelled (using ARIA)'. This isn't a failure but it isn't as helpful as using a proper label. 
 
 ### Checking other pages
 To check other pages you need to add the check link as a bookmark or favorite.
@@ -101,18 +113,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-There are many ways to provide a label. To support assistive technology users, including mouse users, form elements must have a programmatically associated label. When using the 'Check field labels' link, this is shown by the form element being marked as 'Labelled' and the form label being marked with 'Label for field with ID=...'. For example:
-
-![Example of form field with correctly associated label]({{ "/content-images/easy-checks/example-correct-label.png" | relative_url }})
-
-Other checks to make include:
-
-* Click on a label. If the form field is correctly coded then it should receive keyboard focus.
-* After using the 'Check field labels' link, check that there are no fields marked with '✗ Missing label'.
-* Check for labels marked with '! Labelled (using ARIA)'. This isn't a failure but it isn't as helpful as using a proper label.
 
 ## Learn more
 

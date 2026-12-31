@@ -92,6 +92,12 @@ Example form fields:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
+### What to look for
+
+* Check to see that fields marked as required have a visible indicator that they are required.
+* If fields are marked as 'optional' and not 'required' then check to make sure there is a message to say that all fields are required unless marked otherwise.
+* Submit the form and check to see that the fields you thought were required are indicated so.
+
 ### Checking other pages
 
 To check other pages you need to add the check link as a bookmark or favorite.
@@ -112,12 +118,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-* Check to see that fields marked as required have a visible indicator that they are required
-* If fields are marked as 'optional' and not 'required' then check to make sure there is a message to say that all fields are required unless marked otherwise
-* Submit the form and check to see that the fields you thought were required are indicated so
 
 ## Learn more
 

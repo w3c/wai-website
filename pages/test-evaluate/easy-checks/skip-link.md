@@ -75,6 +75,16 @@ Click on the button below:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
+### What to look for
+
+Sometimes the skip navigation link is not the first link on a page. The checking tool provided here only checks for the first link that skips down the current page. It is possible that this link is not one that skips to the main content but just a normal in-page link. This means there is a problem with the skip link.
+
+The wording of the link doesn't matter too much as long as the purpose is clear. Common wording includes:
+
+* Skip navigation
+* Skip to content
+* Skip to main content
+
 ### Checking other pages
 
 To check other pages you need to add the check link as a bookmark or favorite.
@@ -95,16 +105,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-Sometimes the skip navigation link is not the first link on a page. The checking tool provided here only checks for the first link that skips down the current page. It is possible that this link is not one that skips to the main content but just a normal in-page link. This means there is a problem with the skip link.
-
-The wording of the link doesn't matter too much as long as the purpose is clear. Common wording includes:
-
-* Skip navigation
-* Skip to content
-* Skip to main content
 
 ## Learn more
 

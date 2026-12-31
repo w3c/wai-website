@@ -74,6 +74,11 @@ Click on the button below:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
+### What to look for
+
+* Check that there is a title that adequately and briefly describes the content of the page.
+* Check that the title on the page you are are checking is different from other pages on the website.
+
 ### Checking other pages
 
 To check other pages you need to add the check link as a bookmark or favorite.
@@ -94,11 +99,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-* Check that there is a title that adequately and briefly describes the content of the page.
-* Check that the title on the page you are are checking is different from other pages on the website.
 
 ### Tips
 

@@ -89,6 +89,16 @@ Click on the button below:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
+### What to look for
+
+* Does the page have any headings?
+* Did the list start with an H1?
+* Are any heading levels skipped?
+* Are any headings levels blank with no text?
+* Does any text look like a heading but not showing up as one?
+* Does the heading text reflect the content that follows?
+* Do the headings represent the structure of the content, particularly nested content?
+
 ### Checking other pages
 
 To check other pages you need to add the check link as a bookmark or favorite.
@@ -109,16 +119,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-* Does the page have any headings?
-* Did the list start with an H1?
-* Are any heading levels skipped?
-* Are any headings levels blank with no text?
-* Does any text look like a heading but not showing up as one?
-* Does the heading text reflect the content that follows?
-* Do the headings represent the structure of the content, particularly nested content?
 
 ## Learn more
 

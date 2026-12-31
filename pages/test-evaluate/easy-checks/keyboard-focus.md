@@ -75,6 +75,11 @@ Click on the button below:
 
 To remove the changes made when running the check, close the pop-up or refresh the web page.
 
+### What to look for
+
+* Check that all interactive elements have an obvious visual styling.
+* Check that no blank space is highlighted by the check; this indicates a possible link with no text.
+
 ### Checking other pages
 
 To check other pages you need to add the check link as a bookmark or favorite.
@@ -95,11 +100,6 @@ To check other pages you need to add the check link as a bookmark or favorite.
 5. Edit the newly added bookmark to this page.
 6. Paste the script copied into the URL or Link field.
 {% include excol.html type="end" %}
-
-### What to look for
-
-* Check that all interactive elements have an obvious visual styling
-* Check that no blank space is highlighted by the check; this indicates a possible link with no text
 
 ## Learn more
 
