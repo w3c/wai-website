@@ -24,7 +24,20 @@ footer: >
   </p>
 ---
 
-## What are Transcripts?
+{::options toc_levels="2" /}
+
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
+-   TOC is created automatically.
+{:toc}
+
+{::nomarkdown}
+{% include_cached toc.html type="end" %}
+{:/}
+
+## What are transcripts?
 
 **Basic transcripts** are a text version of the speech and non-speech audio information needed to understand the multimedia content. They are similar to captions, but in a format that can be easily opened and read.
 
@@ -49,7 +62,7 @@ Example part of transcript of a podcast interview with two speakers
 {% include box.html type="end" %}
 {:/}
 
-Example part of descriptive transcript
+Example of part of a descriptive transcript
 
 {::nomarkdown}
 {% include box.html type="start" class="simple" %}
@@ -82,17 +95,23 @@ Example part of descriptive transcript
 {% include box.html type="end" %}
 {:/}
 
-## Why are Transcripts important?
+## Why are transcripts important?
 
 Transcripts are important for people who are deafblind to understand a video. Screen reader users may also prefer the transcript over listening to the audio of the video.
 
-## Checking Transcripts
+## Checking transcripts
+
+This check will help you identify whether transcripts are provided for audio and video content, are easy to find, and accurately convey the information needed to understand the content. 
+
+### What to look for
+
+#### Check a transcript is available
 
 * Check for a transcript with the media or a link to a transcript.
 * Transcripts should be easy to find near the audio or video.
 * If the video has important visual content, check that it is described in the transcript.
 
-### Check transcript quality
+#### Check transcript quality
 
 * Is all the speech accurately reflected in the transcript?
 * Are all the speakers identified?

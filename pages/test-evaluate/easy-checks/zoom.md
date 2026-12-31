@@ -24,6 +24,18 @@ footer: >
   </p>
 ---
 
+{::options toc_levels="2" /}
+
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
+-   TOC is created automatically.
+{:toc}
+
+{::nomarkdown}
+{% include_cached toc.html type="end" %}
+{:/}
 
 ## What is Zoom?
 
@@ -40,14 +52,16 @@ Some people just need to enlarge the text a little if they forgot their reading 
 
 ## Checking Zoom
 
-### Checking this page
+This check will help you identify whether the content of a web page remains readable and usable when zoomed to 200%.
 
-This is just for practice. Also, you can see what the check will look like on an accessible page.
+### Practice checking Zoom
 
-* Don't use a big wide browser window. Resize your browser so that it is quite narrow
-* Press 'Ctrl'/'Cmd' with '+' to enlarge the text to 200%. Doing it five times should bring you to 200%
-* Note that all the text wraps to remain within the visible area as you zoomed
-* This page has horizontal text, so no horizontal scrolling is should be required
+To see how the check works, try it on this page.
+
+* Do not use a big wide browser window. Resize your browser so that it is quite narrow.
+* Press 'Ctrl'/'Cmd' with '+' to enlarge the text to 200%. Doing it five times should bring you to 200%.
+* Note that all the text wraps to remain within the visible area as you zoomed.
+* This page has horizontal text, so no horizontal scrolling should be required.
 
 ### Checking other pages 
 
@@ -55,10 +69,10 @@ The same process will work on other pages. However, if the page hasn't been code
    
 ### What to look for
 
-* All text is still readable
-* Text isn't hidden behind other text or images
-* If the content uses a horizontal-writing system then check that horizontal scrolling isn't required to view all the content. For content using vertical-writing systems, vertical scrolling shouldn't be required
-* Sometimes navigation menus change to an icon that can be clicked to access the menu. This is fine
+* All text is still readable.
+* Text is not hidden behind other text or images.
+* If the content uses a horizontal-writing system then check that horizontal scrolling is not required in order to view all the content. For content using vertical-writing systems, vertical scrolling should not be required.
+* Sometimes navigation menus change to an icon that can be clicked to access the menu. This is fine.
 
 ## Learn more
 

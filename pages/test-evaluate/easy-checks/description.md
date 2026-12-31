@@ -24,9 +24,22 @@ footer: >
   </p>
 ---
 
-## What is Audio Description?
+{::options toc_levels="2" /}
 
-Description of visual information is called _audio description_, _video description_, or _described video_ in different countries.
+{::nomarkdown}
+{% include_cached toc.html type="start" title="Page Contents" class="full" %}
+{:/}
+
+-   TOC is created automatically.
+{:toc}
+
+{::nomarkdown}
+{% include_cached toc.html type="end" %}
+{:/}
+
+## What is audio description?
+
+Description of visual information is called "audio description", "video description", or "described video" in different countries.
 
 Audio description explains the visual information needed to understand video content. For example, “Pat opens a small box, looks at a diamond engagement ring, and cries”.
 
@@ -42,11 +55,15 @@ For example,
 
 These videos are also available from the W3C website: <a href="https://www.w3.org/2020/10/TPAC/w3cx-challenging-assumptions.html#talk" >training video (web page)</a>, <a href="http://media.w3.org/wai/perspective-videos/text-to-speech-ad.mp4">story video (MP4 file size 28MB)</a>.
 
-## Why is Audio Description important?
+## Why is audio description important?
 
 Audio description is important for people who cannot see the video adequately including people who are blind and some people with low vision.
 
-## Checking Audio Description
+## Checking audio description
+
+This check will help you identify whether an audio description is needed and, if so, whether all the visual information needed to understand video content is described.
+
+### What to look for
 
 1. Check if description is needed. Are there visual elements that are important to understand the video?
 2. If it is needed, check if description is provided.
@@ -57,10 +74,10 @@ Audio description is important for people who cannot see the video adequately in
 
 Generally, all text in the video should be included in the main audio or a separate description. For example
 
-* title text at the beginning of the video,
-* links and e-mail addresses shown at the end,
-* speakers’ names in text, and
-* text in a presentation.
+* title text at the beginning of the video
+* links and e-mail addresses shown at the end
+* speakers’ names in text
+* text in a presentation
 
 The exact text does not have to be included. However, all of the information in the text needs to be available.
 
