@@ -79,9 +79,10 @@ To remove the changes made when running the check, close the pop-up or refresh t
 To check other pages you need to add the ‘Check images’ link as a bookmark or favorite.
 
 1. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
-2. Drag this link to your browser's bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the 'Add link using keyboard only' instructions below.'); return false;">Check images</a>.
+2. Drag this link to your browser's bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the \'Add link using keyboard only\' instructions below.'); return false;">Check images</a>.
 3. Visit the page you want to check.
-4. Click on the ‘Check images’ link in your bookmarks.
+4. Click on the ‘Check images’ link in your bookmarks or favorites.
+5. To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 {% include excol.html type="start" %}
 #### Add link using keyboard only

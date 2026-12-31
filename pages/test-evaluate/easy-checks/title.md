@@ -79,14 +79,15 @@ To remove the changes made when running the check, close the pop-up or refresh t
 To check other pages you need to add the check link as a bookmark or favorite.
 
 1. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
-2. Drag this link to your browser's bookmarks bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install the bookmarklet, or follow the keyboard-only instructions below.'); return false;">Check page title</a>.
+2. Drag this link to your browser's bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the \'Add link using keyboard only\' instructions.'); return false;">Check page title</a>.
 3. Visit the page you want to check.
-4. Click on the ‘Check page title’ link in your bookmarks.
+4. Click on the ‘Check page title’ link in your bookmarks or favorites.
+5. To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 {% include excol.html type="start" %}
-#### Add using keyboard only
+#### Add link using keyboard only
 {% include excol.html type="middle" %}
-1. Click <button onclick="copyBookmarklet()">Copy code to clipboard</button>.
+1. Click <button onclick="copyBookmarklet()">Copy script to clipboard</button>.
 2. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
 3. Create a bookmark to this page using Ctrl/CMD+D.
 4. Edit your bookmarks — this varies depending on the browser and operating system. There is usually a menu option to manage your bookmarks.

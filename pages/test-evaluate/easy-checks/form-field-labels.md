@@ -86,9 +86,9 @@ To remove the changes made when running the check, close the pop-up or refresh t
 To check other pages you need to add the check link as a bookmark or favorite.
 
 1. Make sure your browser's bookmarks or favorites bar is showing. Ctrl/CMD+Shift+B will usually toggle the bar.
-2. Drag this link to your browser's bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the 'Add link using keyboard only' instructions.'); return false;">Check field labels</a>.
+2. Drag this link to your browser's bookmarks or favorites bar: <a href="{{ page.bookmarklet }}" onclick="alert('Drag this link to your bookmarks bar to install it, or follow the \'Add link using keyboard only\' instructions.'); return false;">Check field labels</a>.
 3. Visit the page you want to check.
-4. Click on the ‘Check field labels’ link in your bookmarks.
+4. Click on the ‘Check field labels’ link in your bookmarks or favorites.
 5. To remove the changes made when running the check, close the pop-up or refresh the web page.
 
 {% include excol.html type="start" %}
